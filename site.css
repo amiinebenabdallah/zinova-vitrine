@@ -55,7 +55,7 @@ a{color:var(--sarcelle-texte)}
 /* ---------- Héros ---------- */
 .heros{position:relative;padding:60px 0 44px}
 .heros-haut{display:grid;grid-template-columns:auto minmax(0,430px);gap:56px;align-items:end;justify-content:space-between}
-.heros h1{font-size:clamp(50px,6.9vw,100px);white-space:nowrap;line-height:.94;letter-spacing:-.045em;font-weight:700}
+.heros h1{font-size:clamp(40px,5.1vw,76px);white-space:nowrap;line-height:1;letter-spacing:-.04em;font-weight:700}
 .heros h1 .l{display:block}
 .heros .chapo{font-size:18px;line-height:1.6;color:var(--discret);margin-bottom:26px}
 .heros .chapo b{color:var(--nuit);font-weight:700}
@@ -522,7 +522,7 @@ html:not(.anim) .metier.entre *{animation:none!important}
   .entete-site .btn{height:40px;padding:0 14px;font-size:13.5px}
   .entete-site .btn .long{display:none}
   .heros{padding:40px 0 28px}
-  .heros h1{font-size:clamp(44px,12.6vw,56px);white-space:normal;line-height:.98}
+  .heros h1{font-size:clamp(28px,9.2vw,50px);white-space:normal;line-height:1.02}
   .heros .chapo{font-size:16.5px}
   .boutons .btn{width:100%}
   .section{padding:80px 0}
@@ -571,3 +571,19 @@ html:not(.anim) .metier.entre *{animation:none!important}
 .langues a:hover{color:var(--nuit);background:var(--trait-doux)}
 .langues [aria-current]{background:var(--nuit);color:#fff}
 @media (max-width:620px){.entete-site .actions{gap:10px}.langues a,.langues span{min-width:36px}}
+
+/* ---------- Ce que fait Zinova : les grands domaines ---------- */
+.domaines-sec{border-top:1px solid var(--trait)}
+.dom-grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px}
+.dom{padding:30px 0 36px;border-top:1px solid var(--trait)}
+.dom:nth-child(-n+3){border-top:2px solid var(--nuit)}
+.dom h3{font-size:22px;line-height:1.2;letter-spacing:-.02em;margin-bottom:6px}
+.dom .sous{color:var(--discret);font-size:15px;margin:0 0 10px}
+.dom .sous.t{color:var(--nuit);font-weight:700;margin-bottom:8px}
+.dom ul+.sous.t{margin-top:20px}
+.dom ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.dom li{position:relative;padding-left:18px;font-size:15.5px;line-height:1.45}
+.dom li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--soleil)}
+.dom-note{margin-top:36px;font-size:15px;color:var(--discret);max-width:720px}
+@media (max-width:1180px){.dom-grille{grid-template-columns:repeat(2,minmax(0,1fr))}.dom:nth-child(3){border-top:1px solid var(--trait)}.dom:nth-child(-n+2){border-top:2px solid var(--nuit)}}
+@media (max-width:760px){.dom-grille{grid-template-columns:minmax(0,1fr)}.dom:nth-child(n){border-top:1px solid var(--trait)}.dom:first-child{border-top:2px solid var(--nuit)}}
