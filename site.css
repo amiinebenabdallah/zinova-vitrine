@@ -467,7 +467,19 @@ html:not(.js) .textes .apres{margin-top:8px;color:var(--sarcelle-texte);font-wei
 .pied p{max-width:560px;font-size:15.5px}
 .pied p+p{margin-top:12px}
 .pied a{color:#fff;font-weight:700}
-.pied .attribution{margin-top:34px;padding-top:22px;border-top:1px solid var(--nuit-trait);font-size:13px;line-height:1.55;color:#9FB1BE;max-width:none}
+.pied-grille{display:grid;grid-template-columns:1.6fr 1fr 1.3fr;gap:48px}
+.pied-marque .btn{margin-top:22px}
+.pied-col h3{font-family:var(--titre);font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:#C9D5DD;margin-bottom:16px}
+.pied-col ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.pied-col a{font-weight:600;color:#fff;text-decoration:none}
+.pied-col a:hover{text-decoration:underline}
+.pied-contact li{display:flex;gap:12px;align-items:flex-start;color:var(--nuit-texte)}
+.pied-contact .ico{width:20px;height:20px;flex:none;margin-top:2px;stroke:var(--soleil);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pied-contact small{display:block;font-size:12.5px;color:#9FB1BE}
+.pied-bas{margin-top:44px;padding-top:22px;border-top:1px solid var(--nuit-trait)}
+.pied .droits{font-size:13.5px;color:#C9D5DD}
+.pied .attribution{margin-top:8px;font-size:12.5px;line-height:1.55;color:#9FB1BE;max-width:none}
+@media (max-width:900px){.pied-grille{grid-template-columns:1fr;gap:32px}}
 .pied .attribution a{color:#C9D5DD;font-weight:600}
 
 /* ---------- Adaptation ---------- */
