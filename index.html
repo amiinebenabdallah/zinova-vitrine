@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zinova, du terrain à l'encaissement, sans ressaisie</title>
-<meta name="description" content="Zinova, le logiciel de gestion des laboratoires et distributeurs de parapharmacie en Tunisie : animatrices, délégués, commandes, stock et achats, facturation et règlements, ressources humaines, tableaux de bord. Du terrain à l'encaissement, sans ressaisie.">
+<meta name="description" content="Zinova, le logiciel de gestion des laboratoires et distributeurs de parapharmacie en Tunisie : animatrices et délégués sur le terrain, commandes, stock par lot, facturation, règlements, tableaux de bord. Du terrain à l'encaissement, sans ressaisie.">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0F1F33">
 <link rel="alternate" hreflang="fr" href="https://zinova.tn/">
 <link rel="alternate" hreflang="en" href="https://zinova.tn/en/">
 <link rel="alternate" hreflang="x-default" href="https://zinova.tn/">
@@ -13,128 +14,144 @@
 <link rel="preload" href="fonts/sora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.className='js'+(window.matchMedia&&matchMedia('(prefers-reduced-motion: no-preference)').matches?' anim':'');</script>
 <link rel="stylesheet" href="site.css">
-<style>:root{--txt-avec:"Avec Zinova"}</style>
 </head>
 <body>
 <a class="evitement" href="#principal">Aller au contenu</a>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- Carte de la Tunisie : contour Natural Earth (domaine public, paquet world-atlas 2.0.2, ISC) ;
+         limites des gouvernorats : geoBoundaries ADM1 (CC BY 4.0), d'après OpenStreetMap (c) les contributeurs d'OpenStreetMap, ODbL.
+         Tracés projetés en Mercator et simplifiés ; voir la mention en pied de page. -->
+    <path id="tn-pays" d="M236.4 299.7L236.6 302.8L234.7 310.6L234.7 314.5L233.7 319.2L234.1 326.5L233.2 333.8L233.2 337.7L234.5 340.4L238.3 344.3L239.8 346.8L240 349.7L238.9 351.8L237 353.7L232.8 356.4L199.4 372.6L197.7 374.2L195.4 379.7L193.5 381.7L189.5 384.7L188.2 385L185 383.8L183.8 385.2L182.5 393.1L179.9 395.4L177.4 399.7L176.4 400.5L173.2 401.7L166.6 401.7L163.7 404.1L159.6 411.1L155.8 415.3L155 417L154.4 421.5L154.4 422.7L158.8 434.4L160.5 441.7L162.4 445.5L162.4 451.9L163.9 456.7L163.9 458.9L163 461.7L159.4 469.3L153.9 475.4L147.8 485.5L140.6 495L138.9 495.8L133 496.6L119.9 503.5L92 377L91.3 375.8L90.5 374.7L59 351.8L51.8 347.3L50.1 345.5L49.3 343L48 326L47.2 323.8L35.7 305.7L34.5 305L33.2 305.2L30.7 304.8L23 299.4L15.9 297.8L14.4 296.1L13.5 292.9L13.5 283.3L12.5 280.4L4.4 266L3.2 260.6L1.1 256L0 249.5L1.3 242.3L1.5 237.1L2.3 235.2L8.9 227.8L11.2 226.7L15 226.1L16.9 224.6L19.5 215L20.7 212.5L23 210.9L28.1 208.6L30.4 206.8L36.2 204.2L40.4 200.8L41.2 199.8L41.9 198L44 196.7L44.4 195.8L42.9 193.5L43.1 192.3L45.9 189.2L46.5 187.6L45.3 180.4L45.3 177.7L48.2 165.8L49.1 163.3L51.8 160.1L56 153.3L53.9 151.8L49.3 149.8L47.8 147.3L47.6 141.7L50.3 134.1L49.9 126L49.7 123.8L48.6 121.3L45.7 116.6L44.8 111.1L45 105.2L46.5 99.8L46.7 95.9L48 90.5L49.3 87.9L48.4 83.8L48.6 80.8L51.4 73L51.6 67.2L51.2 65.9L48 64.4L42.9 63.8L40.4 62.8L40.6 60.2L41.9 58.5L47.4 56L54.6 51.7L55.8 50.2L57.3 47.6L57.7 45.1L56.5 43.6L54.6 42.5L54.8 41.3L56.7 40.4L63.2 39.9L68.3 37.4L68.3 36.6L66.4 33.5L66 29.9L72.7 27.4L77.6 27.4L79.1 27L81.4 24.9L83.7 23.9L86.7 20.3L88.6 16.8L91.6 14.2L98.7 11.2L100.7 8.7L101.7 8.2L109.5 8.1L111.6 7.2L114 5.1L115.2 5.9L116.1 5.7L119.7 4.4L121.8 2.6L123.1 3.4L127.5 1L133 0L134.7 1.1L139.8 1.2L140 5.5L138.1 7L136 7.9L134.7 9.7L136.8 14.1L141 14.5L142.3 13.3L143.8 11L143.6 9.7L140 8.2L137.4 8.7L137.4 8.2L139.6 7.1L140.2 6.1L141.3 6L147 7.4L151 5.9L151.6 6L152.5 7.4L156.7 8L158.6 9.7L163 11.3L164.1 12.3L160.5 13.7L160.1 12.6L158.6 12.3L156.7 12.8L155.6 13.7L156.1 15L157.5 15.6L160.5 15.3L160.9 15.9L161.6 17.4L161.3 18.4L160.9 17.3L158.4 19.8L158.8 23.4L160.9 27.1L163.7 30L166.4 31.5L168.5 34.2L165.6 38.5L164.7 38.7L164.1 38L164.5 36.9L163 36.7L160.9 37.3L159.4 39.3L159.2 40.3L162.6 41.1L164.1 38.9L166.8 43.9L169 45.2L173.8 45.4L178.5 43.4L179.7 42.1L181.4 35.4L182.5 34.6L186.5 34.5L191.2 33.1L194.1 31L196.4 28.9L196.9 27.8L200.2 25L200.9 23.5L200.5 22.7L201.1 21.8L205.3 20.9L207.6 19.2L208.7 19.1L209.8 19.6L210.4 20.8L209.6 23.9L211.7 27.8L212.3 31.5L214.8 34.9L214.4 36.2L213.6 37.3L211.2 38.3L208.1 41L199.8 55.6L196.7 63.5L195 65.6L190.1 66.8L184.6 70L182.5 69.6L180.4 71L178.5 74L176.1 82.7L175.9 90.3L176.1 92.8L178 97.7L178.5 99.9L179.7 102L182.3 104.2L183.8 109L184.6 109.9L188.6 113.7L191.8 115.2L195.4 114L196.4 114.5L197.5 115.5L196.4 117.8L197.5 120.3L205.1 123.5L207.4 123.3L209.1 124.7L210 126.4L207.9 127.3L207.4 129L207.6 130.7L209.1 133.4L211.9 134.2L210.2 135.7L209.8 137.7L209.8 142.5L208.9 144L209.3 146.7L212.7 151.5L216.3 153.6L216.1 154.9L214.6 155L213.4 155.9L212.3 158.2L210.6 159.7L208.9 162.9L207.6 164L208.1 166.1L207.9 168.3L206 170.7L203.6 171.9L201.9 173.7L202.4 175.4L201.9 176.9L201.9 179.8L198.6 182.3L198.3 182.8L199.2 185.2L195.8 187.2L193.9 189.3L191.2 193.5L189.3 195.3L184.8 196.9L183.1 203.2L182.3 204.1L181 204.7L175.5 205.6L173.4 206.7L170.2 211.8L167.5 212.7L166.4 212.3L164.9 212.5L162.6 215.6L155.4 218.8L154.1 220.4L149.9 228.9L148.4 229.8L149.1 232.5L149.3 236.8L151 243.1L152.2 245.8L158.2 254.1L167.5 262.9L174.2 266.3L176.8 266.9L180.8 266.3L185.2 265L190.1 262.7L191.6 265.2L191.4 270L189.7 271.5L188.6 271.9L187.6 274L190.1 278.4L191.4 278.8L193.9 278.3L198.3 275.6L201.5 274.5L202.8 272L202.6 270.8L201.3 269L203 267.6L204.5 268.3L206 267.1L209.3 268.9L210.4 269.6L213.4 274.4L213.6 278L212.1 280.4L213.4 284.8L212.7 286.9L214.4 286.3L216.7 289.1L224.1 292.2L223.3 292.7L217.6 290.9L214.6 290.5L214 292.7L216.3 295.4L216.7 296.8L217.4 297.5L221.2 297.1L228.6 299.4L231.3 299.4L232.2 298.8L232 297.9L229.2 296.2L227.5 294.2L232.8 298L236.4 299.7ZM206.4 253.2L209.8 255.1L210.4 256L205.1 260.4L204.3 263.3L203.8 263.3L204.3 260.8L203.4 261.2L200.2 267.4L199.2 266.4L199.6 264L198.6 262.4L196.7 261L195.6 260.7L193.9 262.9L192.8 263.2L191.6 262.1L190.7 259L190.9 257.2L192 255.2L191.4 250.1L193.5 249.2L198.3 250.3L200.9 250.4L202.8 249.2L206.4 253.2ZM204.7 195.2L206 194.1L212.7 194.2L213.4 195L210 197.7L205.7 196.1L204.7 195.2ZM222.4 186.9L224.8 189.1L224.4 190L214.4 194.7L214 193.5L216.7 190.1L217 188L217.4 187.7L217.6 188.5L218.4 188.9L219.9 188.7L219.5 186.3L221.8 183.1L222.7 183.7L224.4 184L224.8 184.6L223.1 185.2L222.4 186.9Z"/>
+    <path id="tn-gov" pathLength="1" d="M154.8 38.1L154.8 40.4L152.4 40.2L151.1 41.1L149.3 40.2L148.3 41.1L149.6 42.1L150.5 44.1L150 44.6L152.5 45.7L152.2 47L153.5 47.7M150.6 53.1L153.5 47.7L155.4 47.9L157 46.6L155.8 45.6L156.5 44.8L159 45.9L161 43.2L160.2 41.7M163.3 39.5L164.8 39.2M162.9 29.6L164.8 32.7L164 34.6L165 35.2L161.6 36L161.7 34.9L160.6 36.6L158 37.2L156.3 36.1L154.9 36.9L154.2 38.5L152.5 34.8L151.3 34.9L149.6 36.6L145.9 36.9L146.8 36.7L146.6 35.8L147.5 35.9L148.4 34.2L148.1 31.5M140.1 56.6L141.5 56.8L142.3 58.2L149.1 50.2L150.6 53.3L154.1 56.1L156.6 54.7L157 58.6L157.7 58.6L158.8 60.5L164 61.8L162.9 65.7L164.5 66L165.1 64.7L168.5 63M169.6 70.6L168.3 67.7L168.8 63.7L168 62.2L168.9 60.9L168.5 59.6L170.3 58.9L170.4 57.3L169.4 56.1L167.6 56.5L169.9 53.7L169.5 51.5L171.1 51.5L171.4 47.7L172.6 46.2M51.4 126.3L53.5 126.3L53.3 124.9L55.9 122.5L62.5 122.6L64 124.8L66.7 123.2L67.6 121.1L66.9 116.8L67.7 117.1L68 116.3L69.7 116L69.8 113.9L72.2 113.8L72.5 115L73.8 115.2L75.9 114.2L77.8 114.9L80.3 117.2L90.1 120.2M109.3 136.2L106.6 132.2L105.2 132.4L105.1 130.8L101.9 131.6L100 130.2L100.6 127.9L99.4 127.1L99.6 126.3L97.1 126.7L95.5 125.6L94.4 127.4L92.2 125L89 125.1L88.5 122.9L89.3 122.7L87.2 121.9L90.1 120.2L92 121.7L90.4 115.7L91.6 114.2L91.6 111.8L90.3 110.3L91.8 110L92.3 109.2L90.8 109.2L91.1 108.4L92.6 106L94 106.2L95.2 104.9L95.1 102.4L96.2 100.2L99.3 98.1L98.6 97.6L99.4 96.8L98.3 96L98.6 92.3L95.8 89.8L94.7 90.1L91.4 87.7L91.4 85.1L92.6 83.8L91.4 82.7L91.7 81.1L89.3 81.1L86.7 77L87.1 76.4L86.1 76L87 74L88.6 73.2L87.1 69.1L85.1 67.2L84.9 66.4L85.8 65.5M90.3 64.8L84.7 65.7L83.5 67.5L81.7 68.4L80.3 68.1L78.5 69.4L75.7 69.9L74 69.1L72.6 69.9L69.2 68L66.5 68.9L66.2 69.7L62.5 69.5L61 70.8L57.8 71.8L57 73.2L52.7 73M158.8 88.5L160.2 88.7L159.9 90.9L160.8 92.3L160 94.4L163.1 95.9L163.2 100L161.5 104.4L158.7 107.2L157.4 112.1L160 115.6L160.6 119.4L162.9 121.6L166.1 128.6M161.2 159.7L160.4 157.3L161 156.5L158.3 151.5L160.1 147.6L157.5 145L158.8 140.4L160.8 139.2L161 136.5L163.2 134.8L160.2 130.8L167.5 127.8L167.3 129.4L166.6 128.9L167 129.7L166.2 129.5L165.3 131L166.1 132.2L165.8 132.8L169.3 135.2L169.9 136.8L170.9 135.2L170.2 135.2L171.1 134.8L171.7 135.4L172.9 134.9L174.6 136L175.1 139.4L176.1 139.1L176.9 141.3L179 141.9L180 141.3L181.3 142L181.6 138.4L184.1 136.5M208.6 130.8L206.5 130.7L206.3 131.7L204.2 132.1L203.1 131.6L201.9 133.4L202.4 134.1L200.6 134.2L197.8 135.9L197.6 139.2L195.6 140.2L194 139.9L191 136.5L191.3 135.6L188.2 136.7L187.6 135.8L186.9 136.3L185.7 135.7L185.6 134.7L184.1 136.5L183.8 135L182.3 134.5L180.7 135.2L180.8 136.5L177.4 136L177.4 130.6L179.7 129.5L178.8 128L181.5 123.9L184.4 124.8L186.1 122.8L184.8 121.3L185.8 119.2L184.7 117.9L187.3 117.2L188 114.4M179.2 72.8L179.3 71.6L177.8 70L176 72.8L173.1 71.1L169.6 70.6L169.7 73.8L171 76.4L170 78.1L169 78L170.9 79.3L170.3 81.4L168.3 81.3L166.6 83L164.5 82.7L164.5 81.5L163.1 82.1L163.6 86.4L162.4 87.2L161.8 86.5L158.9 87L158.8 88.5L156.9 89L155.5 90.8L156.1 92.6L152.6 93L151.5 90.8L151.6 95.1L150.7 98.5L148.7 97.6L146.5 94.9L145.4 95.7L144.3 95.1L142.3 95.4L140.9 93L138.9 93.1L138 94.5L137.8 92L136.8 90.8L135.1 91.1L133.7 90.3M131.1 222L133.7 226.3L137.4 226.3L137.8 225L139.4 225.8L140.1 227.8L142 230L143.5 229.3L144.2 227.3L146.1 227L149.1 228.7M208.1 164.3L204.2 163.6L202.1 160.8L203.3 159.7L201.4 157.1L200.2 159.1L197.1 160.2L194.5 151L193 150.7L192.2 152.8L192.6 153.3L189.8 154.7L187.7 154.7L185 152.2L181.1 154.3L182.8 157.3L182.5 157.8L179.2 160.4L176.1 161.2L173.2 164.3L171.2 163.5L169.5 161.2L167.8 161.2L166.9 160.4L164.6 161.3L161.5 159.6L157.1 160.7L156.5 162.3L151.5 166.5L151.8 169.2M116.6 135.2L116.7 136.3L118.1 137.3L118 139.8L119 141.5L117.2 142.7L116.3 144.5L120.3 145.9L121.9 150.9L122.6 151.3L123.8 150.2L125.1 151.5L127 151.9L130 154.1L130.4 156.3L133.3 157.7L140.6 158.7L141.5 157.4L145.2 155.7L146.2 156.1L146.5 157.6L148.2 158.9L147.6 162L148.2 163.3L147.7 164.6L148.8 165.9L148.4 166.9L149.1 167L148.5 167.6L151.8 169.2L148.6 178L145.4 182.8L144.5 188.1L143 188.5L143.3 190.7L142.2 193.6L142.7 194.6L141.4 194.9L141 196.2L142.3 196.9L140.6 198.8L141.2 199.8L142.7 199.6L146.3 201.6L147 203L146.3 203.7L151.6 204.6L145 210L143.6 208.7L143.4 211.3L142.1 212.1L139.8 215.6L136.4 216L131.8 218L134.1 222.5L130.2 221.9L121.6 223.1M132.8 65.7L129.4 66.4L127.8 67.4L127.7 68.6L126.3 67.5L122.8 67.5L119.3 64.7L116.5 65.8L114.6 64.8L112.6 66.3L110.5 66.5L109.5 70.1L106.2 72.3L105.2 74.1L103.8 71.3L100.7 71.5L99.5 70.5L97.1 72.1L96 71.9L95.9 69.6L94.4 69.2L94.6 68L91.3 66.2L90.3 64.8L91.9 64.8L91.9 61.7L93.8 60.2L93.3 59.1L93.8 58.4L93.3 56.1L93.8 55L90.3 50L91.2 48.6L91 43.8L89 42.6L86.4 42.7L84.1 41.7L85.4 40.9L84.8 38.9L86.4 37L88.6 36.5L89.4 33.8L85.1 31.1L86 29.1L84.9 26.3L82.6 24.8M122.6 36.9L124.5 40.8L126.8 42.9L130.9 44.3L132.9 46.6L134.8 45.3L134.5 45.9L135.6 46.7L134.9 48.5L136.2 50L135.5 51.4L136.1 52.2L137 51.9L137.3 54.2L139.1 54.1L139.9 55.2L140.1 56.6L138.6 57.2L137.7 59.9L136.2 60.4L134.9 63L133.9 62.9L132.4 64.3L134 68.7L133.4 68.9L133.7 72.6L131.4 74.2L131.9 75.6L128.8 77.5L126.7 77.5L124.3 79.8L127.8 82.8L128.8 82.7L128.9 81.8L131.6 84.1L131.9 86.6L134.5 88.1L133.6 92L127.2 97.3L123.1 102L119.7 104.9L118 105.4L118.3 107.8L119.7 108.5L120.1 109.8L118.6 113.4L119.3 113.9L117.7 113.9L119 115.7L120.7 116.5L120 118.1L116.8 118.1L116.2 119.3L114.8 119.4L112.7 121.1L110.5 119.9L109.1 120.2L107.1 118.7L105.4 119.1L105.2 120.5L107.3 123.6L109.8 125.3L111 127.7L112.2 127.8L113.1 129.4L114.2 129.2L112.6 131.3L114.8 132.2L115.3 134.5L116.6 135.2L115.5 135.8L112.6 135L106.7 137.9L101.7 142.4L98.2 149.7L101.3 153.1L105.5 155.2L103.3 156.4L104.2 158.7L103.6 160.8L108.4 164.7L105.3 169.2L100.1 169.6L98.2 171.1L96.5 171L95.6 173L92.9 173.8L92.3 175.2L91.4 174.9L90.9 178.6L92.8 178.5L92.8 180L84.7 184.3M49.6 189.8L56.6 193.2L60.5 196.4L65 197.3L73.5 190.4L74.7 190.3L76.9 188.3L84.7 184.3L88 189.9L93.3 193.6L95.3 191.5L96.3 191.9L98.5 190.9L98.3 191.7L100.5 192.6L100.9 191.7L102.7 191.5L105.9 195L104.3 200.8L105.2 201.5L106.5 200.7L107.8 202.7L109.9 201.9L109.2 204.3L107.6 206.3L109 206.8L110.4 205.9L113.1 206.4L113.9 207.6L115.9 207.7L116.3 209L118 210.2L119.1 214.8L122.3 215.7L121 217L121.8 222.2L121 225.2L115.1 227L111.5 225.7L108 226.3L103.9 228.8M160.8 17.3L155.3 17.1L153.6 18.4L152.4 24L149.8 26.6L149.4 29.1L148.4 30L149.7 31.2L149.1 31.7L148.3 30.7L148.1 31.5L146.9 30.8L144.8 31.7L143.8 28.9L140 28.8L137.6 27.5L137.1 29.8L135.7 30.3L134.4 33.4L132.8 33.6L131.2 32.6L126.6 35.9L125.5 35.2L123.5 36.1L120.4 38.9L119.6 41.1L116 42.9L114.4 45L112.9 45.7L109.6 42.6L110.5 39.6L112.2 37.3L111.9 36.5L108.6 33.8L107.7 34.9L106.6 33.4L103.9 32.4L104.6 30.7L101.3 27.6L102.1 25.5L100.3 21.7L95.6 22L93.7 19.4L95.9 16L94.2 13.9M51.6 347.1L101.7 336.9L117 332.9L122.2 329.5L124.4 329.5L131 326.3L134.5 327.3L136.8 331.8L138 331.5L138.8 333.1L142.3 334.5L143 336.2L145.2 337L146 336.1L145.9 334.4L141 330.9L143.6 328.9L142.9 325.6L144.7 325.3L146.4 322.5L144.7 320.2L144.3 315.7L147.8 314.9L148.8 314L147.8 312.9L144.3 312.1L143.2 309.1L141.8 308.7L142.6 307.7M215.9 364.7L217.5 360.8L221.9 359.1L226.5 356.1L226.9 355.1L225.9 354.4L220.1 355.9L215.3 345L211.8 335L214.2 332.1L213.3 325.3L213.6 321.8L209.1 312.6L209 310.8L208.1 310L208.9 305.7L207.2 306.8L200.8 305.8L199.3 306.6L191.7 305.2L189.3 305.6L180.9 304.5L178.8 301.9L181.3 301.2L184.1 298.1L176.9 297.3L176.9 295.9L169.6 300.6L167 300.7L162.5 302.8L157.5 306.7L156 306.2L153.9 306.7L153 308.2L145.7 307.7L144.7 309.1L142.6 307.7L143.3 302.1L142.8 297.9L139.7 298.1L135.7 296.9L131 292.4M173 267.7L172.6 269.8L169.9 272L167.6 278L165.5 279.4L164.4 282.2L157.3 283.7L155.9 284.7L156.6 285.2L153.9 286.2L153.5 287L154.3 288.1L152.5 289.5L149.5 290.4L148.1 291.8L143.9 291.4L135.8 293.4L131 292.4L127.4 287.8L125.9 282.9L122.9 281.5L118 277.6L120.5 277.4L122.2 273.4L124 271.4L125.6 270.9L122 271L120.8 269.8L121 267.7L116.6 268.5L115.4 264.3L110.1 262.6L108.9 258L105.3 251.1L103.9 246.9L104.2 239.2L105.3 236.7L109.9 233.9L105.5 231.9L103.9 228.8L102.5 229.7L96.9 230.2L90.3 233.3L80.8 233.4L80.2 235.2L70.5 235.6L69 236.4L68.6 237.6M38.7 204.1L35.2 212.3L36.2 213.6L33 218.6L37.8 223.4L39.7 227.6L47.6 231.3L49.9 230.8L49.8 233.3L50.8 234.3L50.2 236L51.1 238.2L58.3 237.1L63.4 237.7L67.7 237.2L68.7 238.3L67.6 240.9L62.7 247.3L56.9 251.8L51.3 257.5L43.8 261.9L21.6 280.3L15.1 282.6"/>
+  </defs>
+</svg>
+
 <header class="entete-site" id="entete">
   <div class="cadre">
     <a href="#accueil" aria-label="Zinova, accueil"><svg xmlns="http://www.w3.org/2000/svg" class="logo" viewBox="0 0 465 120" role="img" aria-label="Zinova"><title>Zinova</title><defs><mask id="zn-gap-1"><rect width="120" height="120" fill="#fff"/><circle cx="100" cy="20" r="16.5" fill="#000"/></mask></defs><g mask="url(#zn-gap-1)"><rect x="10" y="14" width="96" height="96" rx="28" fill="#0F1F33"/><path d="M38 46 H78 L40 82 H80" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></g><circle cx="100" cy="20" r="14" fill="#F2A541"/><path d="M187.70 99.50L143.70 99.50L143.70 88.30L168.70 58.30L167.70 57L143.80 57L143.80 44.70L186.90 44.70L186.90 55.90L161.80 86L162.80 87.20L187.70 87.20L187.70 99.50ZM212.60 99.50L196.60 99.50L196.60 56.50L189.30 56.50L189.30 44.70L212.60 44.70L212.60 99.50ZM202.80 39.30L202.80 39.30Q198.30 39.30 196.15 36.95Q194 34.60 194 31L194 31Q194 27.30 196.15 24.95Q198.30 22.60 202.80 22.60Q207.30 22.60 209.45 24.95Q211.60 27.30 211.60 31L211.60 31Q211.60 34.60 209.45 36.95Q207.30 39.30 202.80 39.30ZM239.90 99.50L223.90 99.50L223.90 44.70L236.60 44.70L236.60 58.50Q237.10 56.20 237.90 54.20L237.90 54.20Q240 48.60 244.40 45.80Q248.80 43 255.10 43L255.10 43L255.80 43Q265.40 43 270.45 49.25Q275.50 55.50 275.50 68.20L275.50 68.20L275.50 99.50L259.50 99.50L259.50 67.30Q259.50 62.90 256.90 60.10Q254.30 57.30 249.90 57.30L249.90 57.30Q245.40 57.30 242.65 60.15Q239.90 63 239.90 67.60L239.90 67.60L239.90 99.50ZM312.30 101.40L312.30 101.40Q305.10 101.40 299.50 99.15Q293.90 96.90 290.05 93Q286.20 89.10 284.20 84.05Q282.20 79 282.20 73.40L282.20 73.40L282.20 71.10Q282.20 65.40 284.25 60.25Q286.30 55.10 290.25 51.20Q294.20 47.30 299.80 45.05Q305.40 42.80 312.30 42.80L312.30 42.80Q319.40 42.80 324.95 45.05Q330.50 47.30 334.40 51.20Q338.30 55.10 340.40 60.25Q342.50 65.40 342.50 71.10L342.50 71.10L342.50 73.40Q342.50 79 340.50 84.05Q338.50 89.10 334.65 93Q330.80 96.90 325.20 99.15Q319.60 101.40 312.30 101.40ZM312.30 87.90L312.30 87.90Q317 87.90 320.10 85.90Q323.20 83.90 324.85 80.30Q326.50 76.70 326.50 72.30L326.50 72.30Q326.50 67.60 324.80 64.05Q323.10 60.50 319.95 58.40Q316.80 56.30 312.30 56.30L312.30 56.30Q307.90 56.30 304.70 58.40Q301.50 60.50 299.85 64.05Q298.20 67.60 298.20 72.30L298.20 72.30Q298.20 76.70 299.80 80.30Q301.40 83.90 304.60 85.90Q307.80 87.90 312.30 87.90ZM386.20 99.50L360.80 99.50L344.40 44.70L360.90 44.70L372.60 86.20L374.90 86.20L385.00 44.70L400.40 44.70L386.20 99.50ZM452.20 99.50L439.50 99.50L439.50 89Q438.80 91.10 437.90 92.80L437.90 92.80Q435.60 96.70 431.65 98.80Q427.70 100.90 422 100.90L422 100.90Q416.10 100.90 411.65 98.80Q407.20 96.70 404.70 92.75Q402.20 88.80 402.20 83.30L402.20 83.30Q402.20 77.30 405.30 73.45Q408.40 69.60 414 67.75Q419.60 65.90 426.90 65.90L426.90 65.90L436.80 65.90L436.80 65.70Q436.80 61.50 434.80 59.40Q432.80 57.30 428.40 57.30L428.40 57.30Q426.20 57.30 422.60 57.40Q419 57.50 415.20 57.70Q411.40 57.90 408.30 58.10L408.30 58.10L408.30 44.60Q410.60 44.40 413.70 44.20Q416.80 44 420.10 43.90Q423.40 43.80 426.30 43.80L426.30 43.80Q434.70 43.80 440.45 46.20Q446.20 48.60 449.20 53.45Q452.20 58.30 452.20 65.90L452.20 65.90L452.20 99.50ZM436.80 79.20L436.80 74.80L426.80 74.80Q422.60 74.80 420.35 76.85Q418.10 78.90 418.10 82.40L418.10 82.40Q418.10 85.70 420.35 87.75Q422.60 89.80 426.80 89.80L426.80 89.80Q429.50 89.80 431.65 88.85Q433.80 87.90 435.20 85.60Q436.60 83.30 436.80 79.20L436.80 79.20Z" fill="#0F1F33"/></svg></a>
-    <nav class="nav" aria-label="Navigation principale">
-      <a href="#domaines">Ce que fait Zinova</a>
-      <a href="#probleme">Le problème</a>
-      <a href="#metiers">Par métier</a>
-      <a href="#mise-en-place">Mise en place</a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#fonctions">Fonctions</a>
+      <a href="#terrain">Terrain</a>
+      <a href="#pilotage">Pilotage</a>
+      <a href="#stock">Stock et facturation</a>
       <a href="#securite">Sécurité</a>
+      <a href="#mise-en-place">Mise en place</a>
     </nav>
     <div class="actions">
       <nav class="langues" aria-label="Langue"><span lang="fr" aria-current="true">FR</span><a href="en/" lang="en" hreflang="en" title="English version" aria-label="English">EN</a></nav>
       <a class="btn btn-principal" href="#contact">Demander<span class="long">&nbsp;une démonstration</span></a>
+      <button class="menu-bouton" type="button" id="menu-bouton" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
 </header>
 
 <main id="principal">
 <section class="heros" id="accueil" aria-labelledby="titre-heros">
-  <div class="cadre">
-    <div class="heros-haut">
+  <div class="cadre heros-grille">
+    <div>
       <h1 id="titre-heros"><span class="l">Du terrain</span> <span class="l">à l'encaissement,</span> <span class="l">sans ressaisie.</span></h1>
-      <div>
-        <p class="chapo">Zinova est le logiciel de gestion des <b>laboratoires et distributeurs de parapharmacie</b> en Tunisie. Il relie le terrain (animatrices et délégués), les commandes, le stock et les achats, la facturation et les règlements, les ressources humaines et le pilotage de la direction. Une information est saisie une fois, là où elle naît, puis suit son chemin sans être retapée.</p>
-        <div class="boutons">
-          <a class="btn btn-principal" href="#contact">Demander une démonstration</a>
-          <a class="btn btn-second" href="#domaines">Voir ce que fait Zinova</a>
-        </div>
+      <p class="chapo">Zinova est le logiciel de gestion des <b>laboratoires et distributeurs de parapharmacie</b> en Tunisie. Il relie le terrain (animatrices et délégués), les commandes, le stock par lot, la facturation et les règlements, les ressources humaines et le pilotage de la direction. Une information est saisie une fois, là où elle naît, puis suit son chemin sans être retapée.</p>
+      <div class="boutons">
+        <a class="btn btn-principal" href="#contact">Demander une démonstration</a>
+        <a class="btn btn-second" href="#fonctions">Voir ce que fait Zinova</a>
       </div>
+      <ul class="puces">
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Téléphone, tablette, ordinateur</li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></svg>Français et anglais</li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Une société, un espace séparé</li>
+      </ul>
     </div>
-
-    <div class="scene-tournee">
-      <svg class="maillage" viewBox="0 0 1000 360" preserveAspectRatio="none" aria-hidden="true">
-        <path class="cellule" style="--d:.3s" d="M-30 168 L73 215 L118 290 L-30 275Z"/>
-        <path class="cellule" style="--d:1.28s" d="M236 65 L324 106 L340 196 L208 216Z"/>
-        <path class="cellule" style="--d:2.1s" d="M324 106 L459 73 L498 200 L340 196Z"/>
-        <path class="cellule" style="--d:3.03s" d="M613 92 L693 88 L730 173 L560 195Z"/>
-        <path class="cellule" style="--d:4.3s" d="M961 174 L1060 188 L1060 287 L957 289Z"/>
-        <path class="bords" d="M-30 -30L65 -30 M65 -30L230 -30 M230 -30L357 -30 M357 -30L503 -30 M503 -30L573 -30 M573 -30L701 -30 M701 -30L858 -30 M858 -30L972 -30 M972 -30L1060 -30 M-30 75L109 80 M109 80L236 65 M236 65L324 106 M324 106L459 73 M459 73L613 92 M613 92L693 88 M693 88L852 68 M852 68L972 65 M972 65L1060 77 M-30 168L73 215 M73 215L208 216 M208 216L340 196 M340 196L498 200 M498 200L560 195 M560 195L730 173 M730 173L809 209 M809 209L961 174 M961 174L1060 188 M-30 275L118 290 M118 290L185 307 M185 307L314 279 M314 279L434 302 M434 302L561 291 M561 291L689 289 M689 289L854 292 M854 292L957 289 M957 289L1060 287 M-30 400L102 400 M102 400L184 400 M184 400L343 400 M343 400L450 400 M450 400L618 400 M618 400L753 400 M753 400L807 400 M807 400L933 400 M933 400L1060 400 M-30 -30L-30 75 M65 -30L109 80 M230 -30L236 65 M357 -30L324 106 M503 -30L459 73 M573 -30L613 92 M701 -30L693 88 M858 -30L852 68 M972 -30L972 65 M1060 -30L1060 77 M-30 75L-30 168 M109 80L73 215 M236 65L208 216 M324 106L340 196 M459 73L498 200 M613 92L560 195 M693 88L730 173 M852 68L809 209 M972 65L961 174 M1060 77L1060 188 M-30 168L-30 275 M73 215L118 290 M208 216L185 307 M340 196L314 279 M498 200L434 302 M560 195L561 291 M730 173L689 289 M809 209L854 292 M961 174L957 289 M1060 188L1060 287 M-30 275L-30 400 M118 290L102 400 M185 307L184 400 M314 279L343 400 M434 302L450 400 M561 291L618 400 M689 289L753 400 M854 292L807 400 M957 289L933 400 M1060 287L1060 400 M-30 75L73 215 M357 -30L236 65 M560 195L434 302 M693 88L809 209 M809 209L957 289 M73 215L185 307 M573 -30L693 88 M972 65L1060 188"/>
-        <path class="sommets" d="M109 80h0 M236 65h0 M324 106h0 M459 73h0 M613 92h0 M693 88h0 M852 68h0 M972 65h0 M73 215h0 M208 216h0 M340 196h0 M498 200h0 M560 195h0 M730 173h0 M809 209h0 M961 174h0 M118 290h0 M185 307h0 M314 279h0 M434 302h0 M561 291h0 M689 289h0 M854 292h0 M957 289h0"/>
-      </svg>
-      <div class="repere" aria-hidden="true">
-        <svg viewBox="0 0 100 192">
-          <path class="pays" d="M22 10 L34 5 L46 2 L54 8 L60 6 L66 4 L72 2 L75 10 L67 20 L64 28 L72 36 L78 44 L78 54 L72 64 L62 74 L56 84 L64 88 L70 94 L74 104 L76 114 L70 122 L66 140 L64 158 L58 176 L52 189 L48 170 L40 148 L30 128 L20 110 L14 92 L16 72 L10 54 L12 36 L16 22Z"/>
-          <path class="int" d="M54 8 L44 30 L16 22 M44 30 L64 28 M44 30 L56 48 L78 44 M56 48 L42 58 L10 54 M42 58 L40 84 L14 92 M40 84 L56 84 M56 48 L72 64 M40 84 L50 110 L20 110 M50 110 L74 104 M50 110 L54 140 L40 148 M54 140 L66 140"/>
-          <circle class="ici-anneau" cx="58" cy="11" r="7"/>
-          <circle class="ici" cx="58" cy="11" r="3.2"/>
-        </svg>
-        <div class="horloge">
-          <small>Mercredi 14/10, Grand Tunis</small>
-          <strong id="horloge-heros">18:00</strong>
-          <span>Une journée, cinq arrêts</span>
+    <div class="heros-visuel">
+      <svg class="heros-carte" viewBox="0 0 240 504" aria-hidden="true"><use href="#tn-pays" class="pays"/><use href="#tn-gov" class="gov"/></svg>
+      <div class="dev laptop" role="img" aria-label="Maquette du tableau de bord du directeur, données inventées : visites réalisées, animations, ce qui attend une décision, commandes, rentabilité des animations.">
+        <div class="in">
+          <div class="ecran">
+            <div class="barre-url"><i></i><i></i><i></i><b>alpha.zinova.tn</b></div>
+            <div class="app">
+              <div class="lat"><span class="mk"></span><i></i><i class="on"></i><i></i><i></i><i></i><i></i></div>
+              <div class="co">
+                <div class="tt"><h5>Tableau de bord</h5><span>Semaine du 12/10/2026</span></div>
+                <div class="kpis">
+                  <div class="kpi"><small>Visites</small><strong>112<em> / 140</em></strong><div class="barre" style="--w:80%"><i></i></div></div>
+                  <div class="kpi"><small>Animations</small><strong>18</strong><span>réalisées sur 21</span></div>
+                  <div class="kpi sig"><small>À décider</small><strong>3</strong><span>check-in en attente</span></div>
+                  <div class="kpi"><small>Commandes</small><strong>9</strong><span>de la semaine</span></div>
+                </div>
+                <div class="bas2">
+                  <div class="bloc"><h6>Visites de la semaine</h6><div class="histo"><i style="--h:72%"></i><i style="--h:88%"></i><i class="auj" style="--h:80%"></i><i style="--h:5%"></i><i style="--h:5%"></i><i style="--h:5%"></i></div><div class="jours"><span>Lun</span><span>Mar</span><span>Mer</span><span>Jeu</span><span>Ven</span><span>Sam</span></div></div>
+                  <div class="bloc"><h6>Rentabilité des animations</h6><ul class="lignes"><li><span>Pharmacie P05</span><span class="mt">412,500 DT</span><span class="classe">A</span></li><li><span>Parapharmacie P02</span><span class="mt">96,000 DT</span><span class="classe b">B</span></li><li><span>Pharmacie P11</span><span class="mt">−38,250 DT</span><span class="classe c">C</span></li></ul></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="socle"></div>
         </div>
       </div>
-      <svg class="trace" viewBox="0 0 1000 360" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M12 205 H268 L352 121 H692 L776 205 H988"/></svg>
+      <div class="dev tel" role="img" aria-label="Maquette du téléphone de l'animatrice : check-in envoyé, prime estimée.">
+        <div class="in">
+          <div class="phone"><div class="ec">
+            <div class="haut"><small>Mercredi 14/10</small><h4>Ma journée</h4></div>
+            <div class="cor">
+              <div class="cm"><span class="pill ok">Confirmée</span><h5>Animation soin solaire</h5><p class="lieu">Pharmacie P05, Ariana</p><div class="action" style="margin-top:.8em">Photo envoyée à 08:52</div></div>
+              <div class="prime"><small>Prime estimée d'octobre</small><strong>53 %</strong><div class="barre" style="--w:53%"><i></i></div></div>
+            </div>
+            <div class="tabs"><span class="on">Journée</span><span>Planning</span><span>Rapports</span></div>
+          </div></div>
+        </div>
+      </div>
+      <div class="puce-flot p1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h2L10 4h4l1.5 2h2A2.5 2.5 0 0 1 20 8.5V17a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17Z"/><circle cx="12" cy="12.5" r="3.2"/></svg><div>Check-in validé<small>Pharmacie P05</small></div></div>
+      <div class="puce-flot p2 b"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 22 20H2Z"/><path d="M12 10v4.5M12 17.5h.01"/></svg><div>Date proche signalée<small>Lait solaire enfant</small></div></div>
+      <div class="puce-flot p3 c"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h8l4 4v14H7Z"/><path d="M15 3v4h4M10 12h6M10 16h6"/></svg><div>Facture préremplie<small>depuis la commande P02</small></div></div>
+    </div>
+  </div>
+</section>
+<section class="jour" aria-labelledby="titre-jour">
+  <div class="cadre">
+    <h2 class="sr" id="titre-jour">Une journée dans Zinova</h2>
+    <div class="scene" id="scene">
+      <svg class="carte" viewBox="0 0 240 504" aria-hidden="true"><use href="#tn-pays" class="pays"/><use href="#tn-gov" class="gov"/><circle class="tt-anneau" cx="158.6" cy="39.4" r="6"/><circle class="tt-point" cx="158.6" cy="39.4" r="4.2"/></svg>
+      <div class="horloge" aria-hidden="true">
+        <small>Mercredi 14/10, Grand Tunis</small>
+        <strong id="horloge-heros">18:00</strong>
+        <span>Une journée, cinq arrêts</span>
+      </div>
       <ol class="arrets" aria-label="Exemple d'une journée dans Zinova">
-        <li class="arret bas" style="left:1.2%;top:205px;--d:.4s"><i class="point"></i><div class="texte"><time>08:52</time><b>Check-in en pharmacie</b><span>Photo prise sur place, Pharmacie P05, Ariana</span><span class="pastille p-ok">Validé</span></div></li>
-        <li class="arret bas" style="left:26.8%;top:205px;--d:1.38s"><i class="point"></i><div class="texte"><time>10:30</time><b>Visite chez le Dr M01</b><span>Compte rendu saisi sur la tablette</span><span class="pastille p-ok">Réalisée</span></div></li>
-        <li class="arret haut maintenant" style="left:45%;top:121px;--d:2.21s"><i class="point"></i><div class="texte"><time>12:40</time><b>Rapport de ventes</b><span>14 produits vendus, dont 2 à date proche</span><span class="pastille p-att">À valider</span></div></li>
-        <li class="arret haut" style="left:69.2%;top:121px;--d:3.13s"><i class="point"></i><div class="texte"><time>15:10</time><b>Commande au grossiste</b><span>Parapharmacie P02, grossiste choisi</span><span class="pastille p-neutre">Envoyée</span></div></li>
-        <li class="arret bas droite" style="left:98.8%;top:205px;--d:4.4s"><i class="point"></i><div class="texte"><time>18:00</time><b>La direction voit la journée</b><span>Visites, animations, commandes et primes</span></div></li>
+        <li class="arret" style="--d:.4s"><i class="point"></i><time>08:52</time><b>Check-in en pharmacie</b><span class="t">Photo prise sur place, Pharmacie P05, Ariana</span><span class="pastille p-ok">Validé</span></li>
+        <li class="arret" style="--d:1.38s"><i class="point"></i><time>10:30</time><b>Visite chez le Dr M01</b><span class="t">Compte rendu saisi sur la tablette</span><span class="pastille p-ok">Réalisée</span></li>
+        <li class="arret maintenant" style="--d:2.21s"><i class="point"></i><time>12:40</time><b>Rapport de ventes</b><span class="t">14 produits vendus, dont 2 à date proche</span><span class="pastille p-att">À valider</span></li>
+        <li class="arret" style="--d:3.13s"><i class="point"></i><time>15:10</time><b>Commande, puis facture</b><span class="t">Parapharmacie P02 : la facture est préremplie</span><span class="pastille p-neutre">Brouillon prêt</span></li>
+        <li class="arret" style="--d:4.4s"><i class="point"></i><time>18:00</time><b>La direction voit la journée</b><span class="t">Visites, animations, commandes et ce qui attend une décision</span></li>
       </ol>
     </div>
-    <p class="legende">Exemple d'une journée dans Zinova. Le point jaune marque ce qui attend une décision. Lieux et personnes inventés.</p>
+    <p class="legende">Exemple d'une journée dans Zinova. Le point orange marque ce qui attend une décision. Lieux et personnes inventés.</p>
   </div>
 </section>
-
-<section class="section domaines-sec" id="domaines" aria-labelledby="titre-domaines">
+<section class="section blanc" id="fonctions" aria-labelledby="titre-fonctions">
   <div class="cadre">
-    <div class="tete">
-      <h2 id="titre-domaines">Tout le circuit, du terrain à l'encaissement.</h2>
-      <p>Une commande prise sur le terrain préremplit la facture, et les règlements se suivent ensuite à l'échéancier. Chaque société souscrit au noyau (comptes, organisation, catalogue, notifications, audit, documents), puis aux modules dont elle a besoin.</p>
+    <div class="tete rv">
+      <p class="etiquette">Tout le circuit</p>
+      <h2 id="titre-fonctions">Une information saisie une fois suit tout le circuit.</h2>
+      <p>Chaque société souscrit au noyau (comptes, organisation, catalogue, notifications, audit, documents), puis aux modules dont elle a besoin : terrain, délégués, ressources humaines, stock, facturation.</p>
     </div>
-    <div class="dom-grille">
-      <article class="dom">
-        <h3>Le terrain</h3>
-        <p class="sous t">Les animatrices sur smartphone</p>
-        <ul><li>Check-in avec une photo prise sur place</li><li>Rapport de ventes et packs</li><li>Prime estimée en cours de mois</li></ul>
-        <p class="sous t">Les délégués sur tablette</p>
-        <ul><li>Visites et comptes rendus</li><li>Nouveaux contacts</li><li>Commandes directes ou par un grossiste</li></ul>
-      </article>
-      <article class="dom">
-        <h3>Ventes et commandes</h3>
-        <p class="sous">Une commande suit un circuit, avec une preuve et une décision.</p>
-        <ul><li>Commandes directes, ou à travers les grossistes</li><li>Validation par la coordination, refus avec un motif</li><li>Stock estimé des grossistes</li><li>Bons de commande et de sortie en PDF</li></ul>
-      </article>
-      <article class="dom">
-        <h3>Stock et achats</h3>
-        <p class="sous">Ce qui entre, ce qui sort, et d'où cela vient.</p>
-        <ul><li>Dépôts, lots et inventaires</li><li>Prélèvements de produits, avec décharge</li><li>Factures d'achat, y compris en devises</li></ul>
-      </article>
-      <article class="dom">
-        <h3>Facturation et règlements</h3>
-        <p class="sous">De la facture à l'argent reçu.</p>
-        <ul><li>Factures et promotions</li><li>Chèques et traites, échéancier des règlements</li><li>Suivi des impayés et recouvrement</li><li>Retenue à la source</li></ul>
-      </article>
-      <article class="dom">
-        <h3>Pilotage</h3>
-        <p class="sous">La direction voit l'activité, et ce qui attend sa décision.</p>
-        <ul><li>Tableaux de bord</li><li>« À décider aujourd'hui » : tout ce qui attend une réponse</li><li>Statistiques des délégués et des animatrices</li></ul>
-      </article>
-      <article class="dom">
-        <h3>Équipe et ressources humaines</h3>
-        <p class="sous">Le suivi administratif, avec une trace de chaque action.</p>
-        <ul><li>Congés et absences</li><li>Primes du mois et frais</li><li>Matériel remis, avec bon de remise</li></ul>
-      </article>
-    </div>
-    <p class="dom-note">À l'étude, sans date : le lien avec le cabinet comptable et les notifications sur le téléphone quand l'application est fermée.</p>
+    <ol class="chaine rv" id="chaine">
+      <li><span class="rond"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span><h3>Terrain</h3><p>Check-in, visites, rapports</p></li>
+      <li><span class="rond"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 7h11v9h-11zM13.5 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span><h3>Commande</h3><p>Directe ou par un grossiste</p></li>
+      <li><span class="rond"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5Z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></svg></span><h3>Stock</h3><p>Par dépôt et par lot</p></li>
+      <li><span class="rond"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h8l4 4v14H7Z"/><path d="M15 3v4h4M10 12h6M10 16h6"/></svg></span><h3>Facture</h3><p>Préremplie, numérotée</p></li>
+      <li><span class="rond"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.8"/><path d="M6.5 12h.01M17.5 12h.01"/></svg></span><h3>Règlement</h3><p>Chèques, traites, échéances</p></li>
+      <li><span class="rond"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 20v-7M12 20V6M17 20v-10"/></svg></span><h3>Pilotage</h3><p>Tableaux de bord, primes</p></li>
+    </ol>
   </div>
 </section>
-
-<section class="section blanc" id="probleme" aria-labelledby="titre-probleme">
+<section class="section" id="probleme" aria-labelledby="titre-probleme">
   <div class="cadre">
     <div class="probleme-tete">
-      <div class="tete">
+      <div class="tete rv">
+        <p class="etiquette">Le problème</p>
         <h2 id="titre-probleme">Aujourd'hui, le terrain se raconte. Il ne se voit pas.</h2>
-        <p>La journée du terrain passe par trois outils qui ne se parlent pas : un fichier Excel, des groupes WhatsApp et du papier. Le directeur commercial apprend ce qui s'est passé des jours plus tard, et doit croire sur parole. Ensuite, ce qui a été vendu se ressaisit à la main avant d'être facturé, puis encaissé.</p>
+        <p>La journée passe par des outils qui ne se parlent pas : un fichier Excel, des groupes WhatsApp, du papier, un tableur de stock, un cahier de chèques. Le directeur apprend ce qui s'est passé des jours plus tard, et ce qui a été vendu se ressaisit à la main avant d'être facturé, puis encaissé.</p>
       </div>
       <fieldset class="bascule" id="bascule" data-vue="avant" hidden>
         <legend class="sr">Afficher la journée</legend>
@@ -143,345 +160,238 @@
         <input type="radio" name="vue" id="v-apres" value="apres"><label for="v-apres"><i aria-hidden="true"></i>Avec Zinova</label>
       </fieldset>
     </div>
-    <div class="registre" id="registre" data-vue="avant">
-      <div class="registre-tete" aria-hidden="true"><span></span><span></span><span>Aujourd'hui</span><span>Avec Zinova</span></div>
-      <div class="ligne-r" style="--i:0"><div class="rail" aria-hidden="true"><b></b></div><div><h3>Le planning des animatrices</h3><span class="outils"><span class="outil outil-a">Excel</span><span class="outil outil-z" aria-hidden="true">Zinova</span></span></div><div class="textes"><p class="avant">Le planning circule par fichier. Deux animations se chevauchent et personne ne le voit avant le jour J.</p><p class="apres">Le planning est saisi dans Zinova et une animation qui en chevauche une autre est refusée. L'animatrice voit sa semaine sur son téléphone.</p></div></div>
-      <div class="ligne-r" style="--i:1"><div class="rail" aria-hidden="true"><b></b></div><div><h3>La présence en pharmacie</h3><span class="outils"><span class="outil outil-a">WhatsApp</span><span class="outil outil-z" aria-hidden="true">Zinova</span></span></div><div class="textes"><p class="avant">Une photo envoyée dans un groupe, à une heure que personne ne peut vérifier.</p><p class="apres">Le check-in se fait avec une photo prise en direct, à l'heure du serveur. La responsable décide, puis la photo est effacée.</p></div></div>
-      <div class="ligne-r" style="--i:2"><div class="rail" aria-hidden="true"><b></b></div><div><h3>Les visites des délégués</h3><span class="outils"><span class="outil outil-a">Papier</span><span class="outil outil-z" aria-hidden="true">Zinova</span></span></div><div class="textes"><p class="avant">Les comptes rendus arrivent en retard, ressaisis le vendredi, ou pas du tout.</p><p class="apres">Le délégué saisit son compte rendu sur la tablette. Une visite sans compte rendu à minuit compte comme non réalisée.</p></div></div>
-      <div class="ligne-r" style="--i:3"><div class="rail" aria-hidden="true"><b></b></div><div><h3>Les primes</h3><span class="outils"><span class="outil outil-a">À la main</span><span class="outil outil-z" aria-hidden="true">Zinova</span></span></div><div class="textes"><p class="avant">Calculées en fin de mois sur un tableur, puis discutées une par une.</p><p class="apres">La prime est calculée à partir des rapports validés. Chaque animatrice suit sa prime estimée pendant le mois.</p></div></div>
-      <div class="ligne-r" style="--i:4"><div class="rail" aria-hidden="true"><b></b></div><div><h3>Ce que rapporte une animation</h3><span class="outils"><span class="outil outil-a">Inconnu</span><span class="outil outil-z" aria-hidden="true">Zinova</span></span></div><div class="textes"><p class="avant">Personne ne sait si une journée en pharmacie a rapporté plus qu'elle n'a coûté.</p><p class="apres">Chaque animation a sa rentabilité, frais de transport compris, et chaque pharmacie sa classe A, B ou C.</p></div></div>
-      <div class="ligne-r" style="--i:5"><div class="rail" aria-hidden="true"><b></b></div><div><h3>Du bon de commande à l'encaissement</h3><span class="outils"><span class="outil outil-a">Tableur</span><span class="outil outil-z" aria-hidden="true">Zinova</span></span></div><div class="textes"><p class="avant">Le stock est dans un tableur, les factures sont retapées depuis les commandes, les chèques sont suivis sur un cahier.</p><p class="apres">Une commande directe préremplit la facture. Les lots suivent le stock, chaque règlement a son échéance, et les impayés remontent à la direction.</p></div></div>
+    <div class="registre rv" id="registre">
+      <div class="ligne-r"><div><h3>Le planning des animatrices</h3><span class="outils"><span class="outil outil-a">Excel</span><span class="outil outil-z" aria-hidden="true">Zinova</span></span></div><div class="textes"><p class="avant">Le planning circule par fichier. Deux animations se chevauchent et personne ne le voit avant le jour J.</p><p class="apres">Le planning est saisi dans Zinova et une animation qui en chevauche une autre est refusée. L'animatrice voit sa semaine sur son téléphone.</p></div></div>
+      <div class="ligne-r"><div><h3>La présence en pharmacie</h3><span class="outils"><span class="outil outil-a">WhatsApp</span><span class="outil outil-z" aria-hidden="true">Zinova</span></span></div><div class="textes"><p class="avant">Une photo envoyée dans un groupe, à une heure que personne ne peut vérifier.</p><p class="apres">Le check-in se fait avec une photo prise en direct, à l'heure du serveur. La responsable décide, puis la photo est effacée.</p></div></div>
+      <div class="ligne-r"><div><h3>Les visites des délégués</h3><span class="outils"><span class="outil outil-a">Papier</span><span class="outil outil-z" aria-hidden="true">Zinova</span></span></div><div class="textes"><p class="avant">Les comptes rendus arrivent en retard, ressaisis le vendredi, ou pas du tout.</p><p class="apres">Le délégué saisit son compte rendu sur la tablette. Une visite sans compte rendu à minuit compte comme non réalisée.</p></div></div>
+      <div class="ligne-r"><div><h3>Les primes</h3><span class="outils"><span class="outil outil-a">À la main</span><span class="outil outil-z" aria-hidden="true">Zinova</span></span></div><div class="textes"><p class="avant">Calculées en fin de mois sur un tableur, puis discutées une par une.</p><p class="apres">La prime est calculée à partir des rapports validés. Chaque animatrice suit sa prime estimée pendant le mois.</p></div></div>
+      <div class="ligne-r"><div><h3>Les dates et les lots</h3><span class="outils"><span class="outil outil-a">Tableur</span><span class="outil outil-z" aria-hidden="true">Zinova</span></span></div><div class="textes"><p class="avant">Le stock est dans un tableur. La date de péremption n'est connue que de celui qui regarde la boîte.</p><p class="apres">Chaque lot porte sa date. Les dates proches sont signalées dès le rapport de ventes, et l'état de chaque lot se calcule à la date du jour.</p></div></div>
+      <div class="ligne-r"><div><h3>Du bon de commande à l'encaissement</h3><span class="outils"><span class="outil outil-a">Cahier</span><span class="outil outil-z" aria-hidden="true">Zinova</span></span></div><div class="textes"><p class="avant">Les factures sont retapées depuis les commandes, les chèques sont suivis sur un cahier.</p><p class="apres">Une commande directe préremplit la facture. Chaque règlement a son échéance, et les impayés remontent à la direction.</p></div></div>
     </div>
   </div>
 </section>
-
-<section class="section" id="metiers" aria-labelledby="titre-metiers">
+<section class="section blanc" id="terrain" aria-labelledby="titre-terrain">
   <div class="cadre">
-    <div class="tete">
-      <h2 id="titre-metiers">Un écran par métier, sur le bon appareil.</h2>
-      <p>L'animatrice travaille sur son téléphone, le délégué sur une tablette, les responsables et la direction sur l'ordinateur. Chacun ne voit que ce qui le concerne.</p>
+    <div class="tete rv">
+      <p class="etiquette">Le travail terrain</p>
+      <h2 id="titre-terrain">Chacun travaille sur le bon appareil, et ne voit que ce qui le concerne.</h2>
+      <p>L'animatrice sur son téléphone, le délégué sur sa tablette en paysage, les responsables et la direction sur l'ordinateur.</p>
     </div>
-
-    <div class="journee" id="journee">
-      <div class="jr-collant">
-        <div class="jr-horloge" aria-hidden="true">
-          <small>Mercredi 14/10</small>
-          <strong id="jr-heure">08:45</strong>
-          <span id="jr-evenement"><b>08:45</b>Check-in ouvert de 08:45 à 10:00</span>
+    <div class="terrain-grille">
+      <div class="terrain-textes">
+        <div class="rv">
+          <p class="groupe-appareil"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Les animatrices, sur smartphone</p>
+          <ul class="liste-f">
+            <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h2L10 4h4l1.5 2h2A2.5 2.5 0 0 1 20 8.5V17a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17Z"/><circle cx="12" cy="12.5" r="3.2"/></svg></span><div><h3>Un check-in qui prouve la présence</h3><p>Photo prise en direct, à l'heure du serveur, ou scan de l'étiquette QR de la pharmacie. La responsable décide, puis la photo est effacée.</p></div></li>
+            <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h8l4 4v14H7Z"/><path d="M15 3v4h4M10 12h6M10 16h6"/></svg></span><div><h3>Un rapport de ventes par produit et par pack</h3><p>Les ventes de l'animation se saisissent sur place. Un produit à date proche se signale d'une case à cocher, avec son mois de péremption.</p></div></li>
+            <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12h.01"/></svg></span><div><h3>Sa prime estimée, en cours de mois</h3><p>Chaque animatrice suit sa prime à partir de ses propres chiffres, et ses frais de transport. Elle ne voit jamais ceux des autres.</p></div></li>
+          </ul>
         </div>
-        <div class="jr-chapitres">
-          <figure class="jr-ch actif">
-            <figcaption class="jr-texte"><time>08:52</time><h3>Le téléphone de l'animatrice</h3><p>Sa journée, son check-in et sa prime, sans rien demander à personne.</p></figcaption>
-            <div class="jr-appareil" aria-hidden="true">
-              <div class="telephone">
-                <div class="tel-ecran">
-                  <div class="tel-haut"><small>Mercredi 14/10, <span data-heure>08:50</span></small><h4>Ma journée</h4></div>
-                  <div class="tel-corps">
-                    <div class="carte-m signal" id="carte-checkin">
-                      <div class="rang"><span class="pastille p-ok">Confirmée</span><span style="font:700 13px var(--texte)">09:00 – 17:00</span></div>
-                      <h5>Animation soin solaire</h5>
-                      <p class="lieu">Pharmacie P05, Ariana</p>
-                      <p class="fenetre">Check-in ouvert de 08:45 à 10:00</p>
-                      <div class="action"><span class="faire">Faire le check-in</span><span class="ok">Photo envoyée à 08:52</span></div>
-                    </div>
-                    <div class="carte-m prime-m">
-                      <small>Prime estimée d'octobre</small>
-                      <strong>53 %</strong><em>de l'objectif du mois, 8 vendus sur 15</em>
-                      <div class="barre"><i></i></div>
-                    </div>
-                  </div>
-                  <div class="tel-onglets"><span>Ma journée</span><span>Planning</span><span>Rapports</span><span>Profil</span></div>
-                </div>
-              </div>
-            </div>
-          </figure>
-
-          <figure class="jr-ch">
-            <figcaption class="jr-texte"><time>10:30</time><h3>La tablette du délégué</h3><p>Avant d'entrer, il sait qui est passé avant lui et ce qui s'est dit.</p></figcaption>
-            <div class="jr-appareil tablette-cadre" aria-hidden="true">
-              <div class="tablette">
-                <div class="tab-ecran">
-                  <div class="tab-nav"><i></i><i></i><i></i><i></i><i></i></div>
-                  <div class="tab-liste">
-                    <h5>Mercredi 14/10</h5>
-                    <div class="visite active"><time>09:00</time><div><b>Pharmacie P01</b><span>Tunis</span></div></div>
-                    <div class="visite"><time>10:30</time><div><b>Dr M01, dermatologue</b><span>La Marsa</span></div></div>
-                    <div class="visite"><time>12:00</time><div><b>Parapharmacie P02</b><span>Ariana</span></div></div>
-                    <div class="visite"><time>14:30</time><div><b>Grossiste G03</b><span>Ben Arous</span></div></div>
-                  </div>
-                  <div class="tab-detail">
-                    <h5>Pharmacie P01</h5>
-                    <p class="lieu">Visite de 09:00, Tunis</p>
-                    <div class="alerte">Déjà visitée le 09/10 par un collègue de l'équipe VP.</div>
-                    <div class="historique">
-                      <h6>5 dernières visites</h6>
-                      <ol>
-                        <li><time>09/10/2026</time><span>VP 03, équipe VP</span><span class="pastille p-ok">Réalisée</span></li>
-                        <li><time>30/09/2026</time><span>VM 07, équipe VM</span><span class="pastille p-ok">Réalisée</span></li>
-                        <li><time>22/09/2026</time><span>VP 03, équipe VP</span><span class="pastille p-ok">Réalisée</span></li>
-                        <li><time>11/09/2026</time><span>VM 02, équipe VM</span><span class="pastille p-err">Non réalisée</span></li>
-                        <li><time>27/08/2026</time><span>VM 07, équipe VM</span><span class="pastille p-ok">Réalisée</span></li>
-                      </ol>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </figure>
-
-          <figure class="jr-ch">
-            <figcaption class="jr-texte"><time>18:00</time><h3>L'ordinateur de la direction</h3><p>La direction voit la journée : visites, animations, commandes et primes.</p></figcaption>
-            <div class="jr-appareil" aria-hidden="true">
-              <div class="portable">
-                <div class="pc">
-                  <div class="pc-barre"><span class="pc-adresse">alpha.zinova.tn</span></div>
-                  <div class="pc-ecran">
-                    <div class="pc-nav"><i></i><i class="on"></i><i></i><i></i><i></i></div>
-                    <div class="pc-corps">
-                      <div class="pc-titre"><h5>La journée du terrain</h5><span>Mercredi 14/10, <span data-heure>18:00</span></span></div>
-                      <div class="kpis">
-                        <div class="kpi"><small>Visites réalisées</small><strong>23<em> / 28</em></strong><div class="barre"><i></i></div><span>Objectif ajusté aux heures disponibles</span></div>
-                        <div class="kpi"><small>Animations</small><strong>6</strong><span>réalisées, check-in validés</span></div>
-                        <div class="kpi"><small>Commandes</small><strong>4</strong><span>envoyées aux grossistes</span></div>
-                        <div class="kpi signal"><small>Rapports à valider</small><strong>1</strong><span>Pharmacie P05, 12:40</span></div>
-                      </div>
-                      <div class="pc-bas">
-                        <div class="bloc-m"><h6>Visites de la semaine</h6><div class="histo"><i style="--h:72%"></i><i style="--h:88%"></i><i class="auj" style="--h:80%"></i><i style="--h:4%"></i><i style="--h:4%"></i><i style="--h:4%"></i></div><div class="histo-j"><span>Lun</span><span>Mar</span><span>Mer</span><span>Jeu</span><span>Ven</span><span>Sam</span></div></div>
-                        <div class="bloc-m"><h6>Rentabilité des animations</h6><ul class="lignes-m"><li><span>Pharmacie P05</span><span class="mt">412,500 DT</span><span class="classe">A</span></li><li><span>Parapharmacie P02</span><span class="mt">96,000 DT</span><span class="classe b">B</span></li><li><span>Pharmacie P11</span><span class="mt">−38,250 DT</span><span class="classe c">C</span></li></ul></div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="socle"></div>
-              </div>
-            </div>
-          </figure>
+        <div class="rv">
+          <p class="groupe-appareil"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M18.5 12h.01"/></svg>Les délégués, sur tablette</p>
+          <ul class="liste-f">
+            <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2.5v2.5H14zM19 14v2M14 19.5h2.5M19 19.5h1"/></svg></span><div><h3>Des visites préparées et prouvées</h3><p>Planning, cibles à visiter par secteur, portefeuille. Les 5 dernières visites d'une cible et l'alerte « déjà visitée » avant d'entrer. Une visite se réalise par le scan de l'étiquette QR sur place.</p></div></li>
+            <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 5.2a3.5 3.5 0 0 1 0 5.6M18 14.8c1.9.7 3.2 2.4 3.5 5.2"/></svg></span><div><h3>Un compte rendu, une seule fois</h3><p>Saisi sur la tablette le jour même ; une visite sans compte rendu à minuit compte comme non réalisée. Les nouveaux contacts se saisissent sur place.</p></div></li>
+            <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 7h11v9h-11zM13.5 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span><div><h3>Des commandes, directes ou par un grossiste</h3><p>Avec ou sans visite. Le délégué voit la quantité disponible de chaque produit (disponible, faible, rupture), jamais un prix de revient ni un lot.</p></div></li>
+          </ul>
         </div>
-        <div class="jr-jour" aria-hidden="true">
-          <i class="piste"></i><i class="rempli"></i>
-          <span class="cran" style="left:1.3%"><span>08:52</span></span><span class="cran" style="left:18.9%"><span>10:30</span></span><span class="cran" style="left:42.3%"><span>12:40</span></span><span class="cran" style="left:69.4%"><span>15:10</span></span><span class="cran" style="left:100%"><span>18:00</span></span>
+        <div class="install rv">
+          <span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11.5 12 16l4.5-4.5M5 20h14"/></svg></span>
+          <div><h3>Une application installable</h3><p>Elle s'ajoute à l'écran d'accueil du téléphone ou de la tablette. Les scans d'étiquettes faits sans réseau sont mis en attente, puis envoyés au retour de la connexion : l'heure du scan est celle qui compte.</p></div>
         </div>
       </div>
-    </div>
-
-    <div class="roles">
-      <p class="roles-invite" id="roles-invite">Choisissez un métier</p>
-      <div class="onglets" role="tablist" aria-labelledby="roles-invite" hidden>
-        <button class="onglet" type="button" role="tab" id="o-directeur" aria-controls="m-directeur"><small><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Ordinateur</small>Directeur commercial</button>
-        <button class="onglet" type="button" role="tab" id="o-responsable" aria-controls="m-responsable"><small><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Ordinateur</small>Responsable des animatrices</button>
-        <button class="onglet" type="button" role="tab" id="o-manager" aria-controls="m-manager"><small><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Ordinateur</small>Manager des délégués</button>
-        <button class="onglet" type="button" role="tab" id="o-animatrice" aria-controls="m-animatrice"><small><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Téléphone</small>Animatrice</button>
-        <button class="onglet" type="button" role="tab" id="o-delegue" aria-controls="m-delegue"><small><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M18.5 12h.01"/></svg>Tablette</small>Délégué</button>
-        <button class="onglet" type="button" role="tab" id="o-rh" aria-controls="m-rh"><small><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Ordinateur</small>Ressources humaines</button>
+      <div class="terrain-maquettes">
+        <div class="tel-w rv dev" role="img" aria-label="Maquette du rapport de ventes sur le téléphone de l'animatrice, données inventées : produits vendus dont deux à date proche, prime estimée.">
+          <div class="in"><div class="phone"><div class="ec">
+            <div class="haut"><small>Mercredi 14/10, 12:40</small><h4>Rapport de ventes</h4></div>
+            <div class="cor">
+              <div class="cm"><p class="lieu">Animation soin solaire, Pharmacie P05</p>
+                <div class="prod"><b>Crème solaire visage</b><span class="q">6</span></div>
+                <div class="prod"><b>Lait solaire enfant</b><span class="q">4</span><span class="pill att">Date proche</span></div>
+                <div class="prod"><b>Brume après-soleil</b><span class="q">2</span><span class="pill att">Date proche</span></div>
+                <div class="prod"><b>Stick lèvres</b><span class="q">2</span></div>
+                <div class="tot"><span>Total</span><span>14 produits</span></div></div>
+              <div class="prime"><small>Prime estimée d'octobre</small><strong>53 %</strong><div class="barre" style="--w:53%"><i></i></div><em>de l'objectif du mois</em></div>
+            </div>
+            <div class="tabs"><span>Journée</span><span>Planning</span><span class="on">Rapports</span></div>
+          </div></div></div>
+        </div>
+        <div class="tab-w rv dev" role="img" aria-label="Maquette de la tablette du délégué, données inventées : visites du jour, cinq dernières visites de la Pharmacie P01 et alerte déjà visitée.">
+          <div class="in"><div class="tablet"><div class="ec">
+            <div class="nv"><i></i><i class="on"></i><i></i><i></i><i></i></div>
+            <div class="li"><h5>Mercredi 14/10</h5>
+              <div class="vis on"><time>09:00</time><div><b>Pharmacie P01</b><span>Tunis</span></div></div>
+              <div class="vis"><time>10:30</time><div><b>Dr M01</b><span>La Marsa</span></div></div>
+              <div class="vis"><time>12:00</time><div><b>Parapharmacie P02</b><span>Ariana</span></div></div>
+              <div class="vis"><time>14:30</time><div><b>Grossiste G03</b><span>Ben Arous</span></div></div>
+            </div>
+            <div class="de"><h5>Pharmacie P01</h5>
+              <div class="alerte">Déjà visitée le 09/10 par un collègue de l'équipe VP.</div>
+              <ul class="hist">
+                <li><time>09/10/2026</time><span>VP 03</span><span class="pill ok">Réalisée</span></li>
+                <li><time>30/09/2026</time><span>VM 07</span><span class="pill ok">Réalisée</span></li>
+                <li><time>22/09/2026</time><span>VP 03</span><span class="pill ok">Réalisée</span></li>
+                <li><time>11/09/2026</time><span>VM 02</span><span class="pill err">Non réalisée</span></li>
+                <li><time>27/08/2026</time><span>VM 07</span><span class="pill ok">Réalisée</span></li>
+              </ul>
+              <div class="action">Commencer la visite</div>
+            </div>
+          </div></div></div>
+        </div>
       </div>
-
-      <div class="metiers">
-        <article class="metier" id="m-directeur" aria-labelledby="t-directeur">
-          <div class="metier-ecran" aria-hidden="true">
-            <svg class="fond" viewBox="0 0 700 500" preserveAspectRatio="none"><path d="M-20 -20L109 -20 M109 -20L229 -20 M229 -20L389 -20 M389 -20L474 -20 M474 -20L622 -20 M622 -20L720 -20 M-20 103L93 110 M93 110L222 107 M222 107L354 90 M354 90L495 126 M495 126L597 96 M597 96L720 116 M-20 262L125 235 M125 235L279 217 M279 217L402 229 M402 229L479 221 M479 221L609 256 M609 256L720 224 M-20 374L128 364 M128 364L253 348 M253 348L354 355 M354 355L511 366 M511 366L609 374 M609 374L720 368 M-20 520L108 520 M108 520L268 520 M268 520L392 520 M392 520L485 520 M485 520L624 520 M624 520L720 520 M-20 -20L-20 103 M109 -20L93 110 M229 -20L222 107 M389 -20L354 90 M474 -20L495 126 M622 -20L597 96 M720 -20L720 116 M-20 103L-20 262 M93 110L125 235 M222 107L279 217 M354 90L402 229 M495 126L479 221 M597 96L609 256 M720 116L720 224 M-20 262L-20 374 M125 235L128 364 M279 217L253 348 M402 229L354 355 M479 221L511 366 M609 256L609 374 M720 224L720 368 M-20 374L-20 520 M128 364L108 520 M253 348L268 520 M354 355L392 520 M511 366L485 520 M609 374L624 520 M720 368L720 520 M109 -20L222 107 M354 90L479 221 M-20 262L128 364 M479 221L609 374 M253 348L392 520 M622 -20L720 116"/></svg>
-            <div class="portable"><div class="pc"><div class="pc-barre"><span class="pc-adresse">alpha.zinova.tn</span></div><div class="pc-ecran"><div class="pc-nav"><i></i><i class="on"></i><i></i><i></i><i></i></div><div class="pc-corps">
-              <div class="pc-titre"><h5>Tableau de bord</h5><span>Semaine du 12/10/2026</span></div>
-              <div class="kpis">
-                <div class="kpi"><small>Visites réalisées</small><strong>112<em> / 140</em></strong><div class="barre"><i></i></div><span>Objectif ajusté</span></div>
-                <div class="kpi"><small>Animations</small><strong>18</strong><span>réalisées sur 21</span></div>
-                <div class="kpi signal"><small>Check-in en attente</small><strong>3</strong><span>Le plus ancien&nbsp;: 08:52</span></div>
-                <div class="kpi"><small>Commandes</small><strong>9</strong><span>de la semaine</span></div>
-              </div>
-              <div class="bloc-m"><h6>Rentabilité des animations, frais compris</h6><ul class="lignes-m"><li><span>Pharmacie P05, Ariana</span><span class="mt">412,500 DT</span><span class="classe">A</span></li><li><span>Parapharmacie P02, Ariana</span><span class="mt">96,000 DT</span><span class="classe b">B</span></li><li><span>Pharmacie P11, Ben Arous</span><span class="mt">−38,250 DT</span><span class="classe c">C</span></li></ul></div>
-            </div></div></div><div class="socle"></div></div>
-            <span class="donnees">Données inventées</span>
-          </div>
-          <div class="metier-tete">
-            <p class="appareil"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Ordinateur</p>
-            <h3 id="t-directeur">Directeur commercial</h3>
-            <p class="besoin">Savoir ce qui s'est vraiment passé cette semaine, sans attendre les fichiers du lundi.</p>
-          </div>
-          <ul class="metier-points"><li>Visites réalisées face à l'objectif, ajusté aux heures disponibles</li><li>Animations, check-in en attente et commandes de la semaine</li><li>Rentabilité de chaque animation, frais compris</li></ul>
-        </article>
-
-        <article class="metier" id="m-responsable" aria-labelledby="t-responsable">
-          <div class="metier-ecran" aria-hidden="true">
-            <svg class="fond" viewBox="0 0 700 500" preserveAspectRatio="none"><path d="M-20 -20L109 -20 M109 -20L229 -20 M229 -20L389 -20 M389 -20L474 -20 M474 -20L622 -20 M622 -20L720 -20 M-20 103L93 110 M93 110L222 107 M222 107L354 90 M354 90L495 126 M495 126L597 96 M597 96L720 116 M-20 262L125 235 M125 235L279 217 M279 217L402 229 M402 229L479 221 M479 221L609 256 M609 256L720 224 M-20 374L128 364 M128 364L253 348 M253 348L354 355 M354 355L511 366 M511 366L609 374 M609 374L720 368 M-20 520L108 520 M108 520L268 520 M268 520L392 520 M392 520L485 520 M485 520L624 520 M624 520L720 520 M-20 -20L-20 103 M109 -20L93 110 M229 -20L222 107 M389 -20L354 90 M474 -20L495 126 M622 -20L597 96 M720 -20L720 116 M-20 103L-20 262 M93 110L125 235 M222 107L279 217 M354 90L402 229 M495 126L479 221 M597 96L609 256 M720 116L720 224 M-20 262L-20 374 M125 235L128 364 M279 217L253 348 M402 229L354 355 M479 221L511 366 M609 256L609 374 M720 224L720 368 M-20 374L-20 520 M128 364L108 520 M253 348L268 520 M354 355L392 520 M511 366L485 520 M609 374L624 520 M720 368L720 520 M109 -20L222 107 M354 90L479 221 M-20 262L128 364 M479 221L609 374 M253 348L392 520 M622 -20L720 116"/></svg>
-            <div class="portable"><div class="pc"><div class="pc-barre"><span class="pc-adresse">alpha.zinova.tn</span></div><div class="pc-ecran"><div class="pc-nav"><i></i><i></i><i class="on"></i><i></i><i></i></div><div class="pc-corps">
-              <div class="pc-titre"><h5>Planning des animatrices</h5><span>Semaine du 12/10/2026</span></div>
-              <div class="bloc-m">
-                <div class="planning">
-                  <span></span><b>Lun</b><b>Mar</b><b>Mer</b><b>Jeu</b><b>Ven</b><b>Sam</b>
-                  <span>A 01</span><i class="a"></i><i class="a"></i><i class="a"></i><i></i><i class="a"></i><i></i>
-                  <span>A 02</span><i></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="x"></i><i></i>
-                  <span>A 03</span><i class="a"></i><i></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="a"></i>
-                </div>
-                <p class="refus" style="margin-top:8px">A 02, vendredi : chevauchement refusé</p>
-              </div>
-              <div class="bloc-m signal" style="--fond-signal:var(--brume)"><h6>Check-in à valider, du plus ancien au plus récent</h6><ul class="lignes-m file-m"><li><span class="h">08:52</span><span>A 01, Pharmacie P05</span><span class="btn-m">Voir la photo</span></li><li><span class="h">09:04</span><span>A 03, Pharmacie P11</span><span class="btn-m">Voir la photo</span></li><li><span class="h">09:15</span><span>A 02, Parapharmacie P02</span><span class="btn-m">Voir la photo</span></li></ul></div>
-            </div></div></div><div class="socle"></div></div>
-            <span class="donnees">Données inventées</span>
-          </div>
-          <div class="metier-tete">
-            <p class="appareil"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Ordinateur</p>
-            <h3 id="t-responsable">Responsable des animatrices</h3>
-            <p class="besoin">Planifier sans conflit et décider vite, sans courir après les photos.</p>
-          </div>
-          <ul class="metier-points"><li>Planning du lundi au samedi, chevauchements refusés</li><li>Check-in à valider, du plus ancien au plus récent</li><li>Rapports de ventes et produits à date proche</li></ul>
-        </article>
-
-        <article class="metier" id="m-manager" aria-labelledby="t-manager">
-          <div class="metier-ecran" aria-hidden="true">
-            <svg class="fond" viewBox="0 0 700 500" preserveAspectRatio="none"><path d="M-20 -20L109 -20 M109 -20L229 -20 M229 -20L389 -20 M389 -20L474 -20 M474 -20L622 -20 M622 -20L720 -20 M-20 103L93 110 M93 110L222 107 M222 107L354 90 M354 90L495 126 M495 126L597 96 M597 96L720 116 M-20 262L125 235 M125 235L279 217 M279 217L402 229 M402 229L479 221 M479 221L609 256 M609 256L720 224 M-20 374L128 364 M128 364L253 348 M253 348L354 355 M354 355L511 366 M511 366L609 374 M609 374L720 368 M-20 520L108 520 M108 520L268 520 M268 520L392 520 M392 520L485 520 M485 520L624 520 M624 520L720 520 M-20 -20L-20 103 M109 -20L93 110 M229 -20L222 107 M389 -20L354 90 M474 -20L495 126 M622 -20L597 96 M720 -20L720 116 M-20 103L-20 262 M93 110L125 235 M222 107L279 217 M354 90L402 229 M495 126L479 221 M597 96L609 256 M720 116L720 224 M-20 262L-20 374 M125 235L128 364 M279 217L253 348 M402 229L354 355 M479 221L511 366 M609 256L609 374 M720 224L720 368 M-20 374L-20 520 M128 364L108 520 M253 348L268 520 M354 355L392 520 M511 366L485 520 M609 374L624 520 M720 368L720 520 M109 -20L222 107 M354 90L479 221 M-20 262L128 364 M479 221L609 374 M253 348L392 520 M622 -20L720 116"/></svg>
-            <div class="portable"><div class="pc"><div class="pc-barre"><span class="pc-adresse">alpha.zinova.tn</span></div><div class="pc-ecran"><div class="pc-nav"><i></i><i></i><i></i><i class="on"></i><i></i></div><div class="pc-corps">
-              <div class="pc-titre"><h5>Visites par délégué</h5><span>Semaine du 12/10/2026</span></div>
-              <div class="bloc-m">
-                <table class="tableau-m"><thead><tr><th>Délégué</th><th>Équipe</th><th>Visites</th><th>Journée vide</th></tr></thead>
-                <tbody>
-                  <tr><td>VP 03</td><td>VP</td><td class="n">14 / 16<span class="jauge" style="--w:88%"><i></i></span></td><td></td></tr>
-                  <tr><td>VM 07</td><td>VM</td><td class="n">11 / 12<span class="jauge" style="--w:92%"><i></i></span></td><td></td></tr>
-                  <tr><td>VM 02</td><td>VM</td><td class="n">6 / 12<span class="jauge" style="--w:50%"><i></i></span></td><td><span class="pastille p-neutre">Congé, validé</span></td></tr>
-                  <tr><td>VMR 01</td><td>VMR</td><td class="n">0 / 8<span class="jauge" style="--w:0%"><i></i></span></td><td><span class="pastille p-neutre">Formation, validée</span></td></tr>
-                </tbody></table>
-              </div>
-              <div class="bloc-m"><h6>Portefeuille de VP 03</h6><ul class="lignes-m"><li><span>Groupe Tunis nord, superviseur VP 01</span><span class="mt">42 cibles</span><span></span></li></ul></div>
-            </div></div></div><div class="socle"></div></div>
-            <span class="donnees">Données inventées</span>
-          </div>
-          <div class="metier-tete">
-            <p class="appareil"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Ordinateur</p>
-            <h3 id="t-manager">Manager des délégués</h3>
-            <p class="besoin">Savoir qui a visité qui, et pourquoi une journée est restée vide.</p>
-          </div>
-          <ul class="metier-points"><li>Visites par délégué et par équipe, VP, VM et VMR</li><li>Inactivités validées : congé, formation, réunion</li><li>Portefeuilles, groupes et superviseurs</li></ul>
-        </article>
-
-        <article class="metier" id="m-animatrice" aria-labelledby="t-animatrice">
-          <div class="metier-ecran" aria-hidden="true">
-            <svg class="fond" viewBox="0 0 700 500" preserveAspectRatio="none"><path d="M-20 -20L109 -20 M109 -20L229 -20 M229 -20L389 -20 M389 -20L474 -20 M474 -20L622 -20 M622 -20L720 -20 M-20 103L93 110 M93 110L222 107 M222 107L354 90 M354 90L495 126 M495 126L597 96 M597 96L720 116 M-20 262L125 235 M125 235L279 217 M279 217L402 229 M402 229L479 221 M479 221L609 256 M609 256L720 224 M-20 374L128 364 M128 364L253 348 M253 348L354 355 M354 355L511 366 M511 366L609 374 M609 374L720 368 M-20 520L108 520 M108 520L268 520 M268 520L392 520 M392 520L485 520 M485 520L624 520 M624 520L720 520 M-20 -20L-20 103 M109 -20L93 110 M229 -20L222 107 M389 -20L354 90 M474 -20L495 126 M622 -20L597 96 M720 -20L720 116 M-20 103L-20 262 M93 110L125 235 M222 107L279 217 M354 90L402 229 M495 126L479 221 M597 96L609 256 M720 116L720 224 M-20 262L-20 374 M125 235L128 364 M279 217L253 348 M402 229L354 355 M479 221L511 366 M609 256L609 374 M720 224L720 368 M-20 374L-20 520 M128 364L108 520 M253 348L268 520 M354 355L392 520 M511 366L485 520 M609 374L624 520 M720 368L720 520 M109 -20L222 107 M354 90L479 221 M-20 262L128 364 M479 221L609 374 M253 348L392 520 M622 -20L720 116"/></svg>
-            <div class="telephone tel-mini"><div class="tel-ecran">
-              <div class="tel-haut"><small>Mercredi 14/10, 12:40</small><h4>Rapport de ventes</h4></div>
-              <div class="tel-corps">
-                <div class="carte-m">
-                  <p class="lieu" style="margin-bottom:4px">Animation soin solaire, Pharmacie P05</p>
-                  <div class="prod"><b>Crème solaire visage</b><span class="q">6</span></div>
-                  <div class="prod"><b>Lait solaire enfant</b><span class="q">4</span><span class="pastille p-att">Date proche</span></div>
-                  <div class="prod"><b>Brume après-soleil</b><span class="q">2</span><span class="pastille p-att">Date proche</span></div>
-                  <div class="prod"><b>Stick lèvres</b><span class="q">2</span></div>
-                  <div class="total-m"><span>Total</span><b style="color:var(--nuit)">14 produits</b></div>
-                </div>
-                <div class="carte-m prime-m"><small>Prime estimée d'octobre</small><strong>53 %</strong><em>de l'objectif du mois, ses chiffres seulement</em><div class="barre"><i></i></div></div>
-              </div>
-              <div class="tel-onglets"><span style="color:var(--discret)">Ma journée</span><span>Planning</span><span style="color:var(--sarcelle-texte)">Rapports</span><span>Profil</span></div>
-            </div></div>
-            <span class="donnees">Données inventées</span>
-          </div>
-          <div class="metier-tete">
-            <p class="appareil"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Téléphone</p>
-            <h3 id="t-animatrice">Animatrice</h3>
-            <p class="besoin">Prouver sa journée en quelques gestes et savoir ce qu'elle gagne.</p>
-          </div>
-          <ul class="metier-points"><li>Check-in avec une photo prise sur place</li><li>Rapport de ventes, produit à date proche signalé</li><li>Prime estimée en cours de mois, ses chiffres seulement</li></ul>
-        </article>
-
-        <article class="metier" id="m-delegue" aria-labelledby="t-delegue">
-          <div class="metier-ecran" aria-hidden="true">
-            <svg class="fond" viewBox="0 0 700 500" preserveAspectRatio="none"><path d="M-20 -20L109 -20 M109 -20L229 -20 M229 -20L389 -20 M389 -20L474 -20 M474 -20L622 -20 M622 -20L720 -20 M-20 103L93 110 M93 110L222 107 M222 107L354 90 M354 90L495 126 M495 126L597 96 M597 96L720 116 M-20 262L125 235 M125 235L279 217 M279 217L402 229 M402 229L479 221 M479 221L609 256 M609 256L720 224 M-20 374L128 364 M128 364L253 348 M253 348L354 355 M354 355L511 366 M511 366L609 374 M609 374L720 368 M-20 520L108 520 M108 520L268 520 M268 520L392 520 M392 520L485 520 M485 520L624 520 M624 520L720 520 M-20 -20L-20 103 M109 -20L93 110 M229 -20L222 107 M389 -20L354 90 M474 -20L495 126 M622 -20L597 96 M720 -20L720 116 M-20 103L-20 262 M93 110L125 235 M222 107L279 217 M354 90L402 229 M495 126L479 221 M597 96L609 256 M720 116L720 224 M-20 262L-20 374 M125 235L128 364 M279 217L253 348 M402 229L354 355 M479 221L511 366 M609 256L609 374 M720 224L720 368 M-20 374L-20 520 M128 364L108 520 M253 348L268 520 M354 355L392 520 M511 366L485 520 M609 374L624 520 M720 368L720 520 M109 -20L222 107 M354 90L479 221 M-20 262L128 364 M479 221L609 374 M253 348L392 520 M622 -20L720 116"/></svg>
-            <div class="tablette"><div class="tab-ecran" style="min-height:360px">
-              <div class="tab-nav"><i></i><i></i><i></i><i></i><i></i></div>
-              <div class="tab-liste">
-                <h5>Commande</h5>
-                <p class="lieu" style="font-size:13px;color:var(--discret);margin-top:-6px">Parapharmacie P02, Ariana</p>
-                <div class="choix-m"><span class="on">Avec la visite de 12:00</span><span>Sans visite</span></div>
-                <h5 style="font-size:14px;margin-top:6px">Grossiste</h5>
-                <div class="choix-m"><span class="on">Grossiste G03, Ben Arous</span><span>Grossiste G01, Tunis</span></div>
-              </div>
-              <div class="tab-detail">
-                <h5>Produits commandés</h5>
-                <div class="historique">
-                  <div class="prod"><b>Crème solaire visage</b><span class="q">24</span></div>
-                  <div class="prod"><b>Gel nettoyant doux</b><span class="q">12</span></div>
-                  <div class="prod"><b>Sérum hydratant</b><span class="q">6</span></div>
-                  <div class="total-m"><span>3 produits</span><b style="color:var(--nuit)">42 unités</b></div>
-                </div>
-                <div class="carte-m" style="padding:0;border:0;background:none"><div class="action">Envoyer la commande</div></div>
-              </div>
-            </div></div>
-            <span class="donnees">Données inventées</span>
-          </div>
-          <div class="metier-tete">
-            <p class="appareil"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M18.5 12h.01"/></svg>Tablette</p>
-            <h3 id="t-delegue">Délégué</h3>
-            <p class="besoin">Préparer sa visite, la rendre compte une fois, commander sur place.</p>
-          </div>
-          <ul class="metier-points"><li>Planning et compte rendu de visite</li><li>5 dernières visites et alerte « déjà visitée »</li><li>Commande avec ou sans visite, grossiste au choix</li></ul>
-        </article>
-
-        <article class="metier" id="m-rh" aria-labelledby="t-rh">
-          <div class="metier-ecran" aria-hidden="true">
-            <svg class="fond" viewBox="0 0 700 500" preserveAspectRatio="none"><path d="M-20 -20L109 -20 M109 -20L229 -20 M229 -20L389 -20 M389 -20L474 -20 M474 -20L622 -20 M622 -20L720 -20 M-20 103L93 110 M93 110L222 107 M222 107L354 90 M354 90L495 126 M495 126L597 96 M597 96L720 116 M-20 262L125 235 M125 235L279 217 M279 217L402 229 M402 229L479 221 M479 221L609 256 M609 256L720 224 M-20 374L128 364 M128 364L253 348 M253 348L354 355 M354 355L511 366 M511 366L609 374 M609 374L720 368 M-20 520L108 520 M108 520L268 520 M268 520L392 520 M392 520L485 520 M485 520L624 520 M624 520L720 520 M-20 -20L-20 103 M109 -20L93 110 M229 -20L222 107 M389 -20L354 90 M474 -20L495 126 M622 -20L597 96 M720 -20L720 116 M-20 103L-20 262 M93 110L125 235 M222 107L279 217 M354 90L402 229 M495 126L479 221 M597 96L609 256 M720 116L720 224 M-20 262L-20 374 M125 235L128 364 M279 217L253 348 M402 229L354 355 M479 221L511 366 M609 256L609 374 M720 224L720 368 M-20 374L-20 520 M128 364L108 520 M253 348L268 520 M354 355L392 520 M511 366L485 520 M609 374L624 520 M720 368L720 520 M109 -20L222 107 M354 90L479 221 M-20 262L128 364 M479 221L609 374 M253 348L392 520 M622 -20L720 116"/></svg>
-            <div class="portable"><div class="pc"><div class="pc-barre"><span class="pc-adresse">alpha.zinova.tn</span></div><div class="pc-ecran"><div class="pc-nav"><i></i><i></i><i></i><i></i><i class="on"></i></div><div class="pc-corps">
-              <div class="pc-titre"><h5>Calendrier des absences</h5><span>Octobre 2026</span></div>
-              <div class="pc-bas">
-                <div class="bloc-m">
-                  <div class="calendrier">
-                    <b>Lun</b><b>Mar</b><b>Mer</b><b>Jeu</b><b>Ven</b><b>Sam</b>
-                    <i></i><i></i><i></i><i>1</i><i>2</i><i>3</i>
-                    <i>5</i><i class="c">6</i><i class="c">7</i><i class="c">8</i><i>9</i><i>10</i>
-                    <i>12</i><i>13</i><i>14</i><i class="f">15</i><i>16</i><i>17</i>
-                    <i>19</i><i>20</i><i class="c">21</i><i class="c">22</i><i class="c">23</i><i>24</i>
-                    <i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i>31</i>
-                  </div>
-                  <div class="legende-m"><span>Congé</span><span>Jour férié</span></div>
-                </div>
-                <div class="bloc-m"><h6>Demandes de congé</h6><ul class="lignes-m"><li><span>VM 02, 21 au 23/10</span><span class="pastille p-ok">Validé</span><span></span></li><li><span>A 03, 02/11</span><span class="pastille p-neutre">Demandé</span><span></span></li></ul>
-                  <h6 style="margin-top:12px">Matériel remis</h6><ul class="lignes-m"><li><span>Tablette, VP 03</span><span class="mt">Bon de remise</span><span></span></li></ul></div>
-              </div>
-            </div></div></div><div class="socle"></div></div>
-            <span class="donnees">Données inventées</span>
-          </div>
-          <div class="metier-tete">
-            <p class="appareil"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Ordinateur</p>
-            <h3 id="t-rh">Ressources humaines</h3>
-            <p class="besoin">Tenir les congés, le matériel et les frais sans relances par téléphone.</p>
-          </div>
-          <ul class="metier-points"><li>Congés, soldes acquis chaque mois, calendrier des absences</li><li>Matériel remis, avec bon de remise</li><li>Primes du mois et frais de transport des animatrices</li></ul>
-        </article>
-      </div>
-    </div>
-
-    <div class="decideur">
-      <div>
-        <h3>Pour la direction générale et le financier</h3>
-        <p>Une animation coûte une journée de salaire, un déplacement et des produits. Zinova dit ce qu'elle a rapporté, et calcule ce que chacun a gagné à partir de ce qui a été validé.</p>
-      </div>
-      <dl>
-        <div><dt>Des primes qu'on ne recalcule plus</dt><dd>Calculées à partir des rapports validés, avec le détail par produit et par marque.</dd></div>
-        <div><dt>Des animations comparées</dt><dd>Rentabilité de chaque animation, frais compris ; pharmacies classées A, B ou C.</dd></div>
-        <div><dt>Une licence annuelle, par module</dt><dd>Le noyau commun, puis les modules de votre choix. Tarifs sur demande.</dd></div>
-      </dl>
     </div>
   </div>
 </section>
-
-<section class="section blanc" id="mise-en-place" aria-labelledby="titre-mise">
+<section class="section" id="pilotage" aria-labelledby="titre-pilotage">
   <div class="cadre">
-    <div class="tete">
-      <h2 id="titre-mise">Comment Zinova se met en place</h2>
-      <p>Pas d'installation sur vos ordinateurs : chaque personne ouvre Zinova dans son navigateur ou l'installe sur son téléphone.</p>
+    <div class="tete rv">
+      <p class="etiquette">Aide à la décision</p>
+      <h2 id="titre-pilotage">Décider avec ce qui s'est vraiment passé, pas avec ce qu'on vous raconte.</h2>
+      <p>Les chiffres naissent de la saisie du terrain : le tableau de bord n'attend ni fichier ni relance.</p>
     </div>
-    <div class="etapes-zone" id="etapes">
-      <svg class="etapes-trace" viewBox="0 0 1000 80" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M17 60 H440 L480 20 H767"/></svg>
-      <ol class="etapes">
-      <li style="--i:0"><h3>Nous ouvrons l'espace de votre société</h3><p>À votre adresse, par exemple alpha.zinova.tn, avec les modules que vous avez choisis.</p></li>
-      <li style="--i:1"><h3>Vos données de départ sont chargées</h3><p>Le référentiel des pharmacies, parapharmacies et médecins est déjà là. Nous ajoutons vos produits, vos objectifs et vos équipes.</p></li>
-      <li style="--i:2"><h3>Chacun active son compte</h3><p>Un e-mail, un lien à usage unique, un mot de passe choisi par la personne. La direction ajoute un code à 6 chiffres.</p></li>
-      <li style="--i:3"><h3>Le terrain travaille, vous voyez</h3><p>Dès la première journée, les check-in, les visites et les rapports arrivent dans votre tableau de bord.</p></li>
-    </ol>
+    <div class="cartes">
+      <article class="carte-f rv" style="--i:0"><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 20v-7M12 20V6M17 20v-10"/></svg></span><h3>Tableaux de bord</h3><p class="sous">La journée et la semaine, d'un coup d'œil</p><ul><li>Visites, animations, commandes face aux objectifs</li><li>« À décider aujourd'hui » : tout ce qui attend une réponse, rappels compris</li><li>Un point du lundi par e-mail, dans la langue de chacun</li></ul></article>
+      <article class="carte-f rv" style="--i:1"><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Le rythme des délégués</h3><p class="sous">Des statistiques en jours, justes</p><ul><li>Objectif ajusté aux jours réellement disponibles</li><li>Un congé validé compte comme inactivité validée</li><li>Statistiques par équipe, export Excel</li></ul></article>
+      <article class="carte-f rv" style="--i:2"><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.7-6.5-11a6.5 6.5 0 0 1 13 0c0 5.3-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg></span><h3>Le potentiel des secteurs</h3><p class="sous">Recruter, ou répartir autrement ?</p><ul><li>Pharmacies et médecins par classe A, B, C, face aux visites faites</li><li>État sous-couvert, équilibré ou sur-couvert, avec ses raisons écrites</li><li>Une suggestion chiffrée, et ses limites dites franchement</li></ul></article>
+      <article class="carte-f rv" style="--i:3"><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span><h3>La rentabilité des animations</h3><p class="sous">Ce qu'une journée en pharmacie a rapporté</p><ul><li>Ventes avant, pendant, après, comparées à des pharmacies témoins</li><li>Frais de transport compris, pharmacies classées A, B ou C</li><li>Classement par animatrice et par produit</li></ul></article>
+      <article class="carte-f rv" style="--i:4"><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Des signaux, pas des accusations</h3><p class="sous">Savoir qui regarder de plus près</p><ul><li>Pharmacies à risque : une note de santé de 0 à 100, avec ses critères visibles</li><li>Points à vérifier : visites très courtes, comptes rendus copiés, comparés à l'équipe</li><li>Jamais de note globale d'une personne</li></ul></article>
+      <article class="carte-f rv" style="--i:5"><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.8"/><path d="M6.5 12h.01M17.5 12h.01"/></svg></span><h3>Des primes calculées</h3><p class="sous">Plus de tableur de fin de mois</p><ul><li>Calculées à partir des rapports validés, détail par produit et par marque</li><li>L'animatrice suit sa prime estimée pendant le mois</li><li>Le Directeur voit les primes d'un mois une fois celui-ci clôturé</li></ul></article>
+    </div>
+    <div class="deux" style="margin-top:72px">
+      <div class="rv">
+        <p class="etiquette">Le tableau de bord du directeur</p>
+        <h3 style="font-size:clamp(26px,2.6vw,36px);line-height:1.15">Savoir ce qui s'est vraiment passé cette semaine, sans attendre les fichiers du lundi.</h3>
+        <p style="margin-top:16px;color:var(--discret);font-size:18px">Une animation coûte une journée de salaire, un déplacement et des produits. Zinova dit ce qu'elle a rapporté, et calcule ce que chacun a gagné à partir de ce qui a été validé.</p>
+      </div>
+      <div class="visuel rv dev" role="img" aria-label="Maquette de l'écran de pilotage, données inventées : indicateurs de la journée du terrain et rentabilité des animations.">
+        <div class="in"><div class="carte-m">
+          <div class="ent"><h5>La journée du terrain</h5><small>Mercredi 14/10, 18:00</small></div>
+          <div style="padding:1em;display:grid;gap:.9em;background:var(--brume)">
+            <div class="kpis">
+              <div class="kpi"><small>Visites réalisées</small><strong>23<em> / 28</em></strong><div class="barre" style="--w:82%"><i></i></div></div>
+              <div class="kpi"><small>Animations</small><strong>6</strong><span>check-in validés</span></div>
+              <div class="kpi"><small>Commandes</small><strong>4</strong><span>envoyées</span></div>
+              <div class="kpi sig"><small>Rapports</small><strong>1</strong><span>à valider</span></div>
+            </div>
+            <div class="bloc"><h6>Rentabilité des animations, frais compris</h6><ul class="lignes"><li><span>Pharmacie P05, Ariana</span><span class="mt">412,500 DT</span><span class="classe">A</span></li><li><span>Parapharmacie P02, Ariana</span><span class="mt">96,000 DT</span><span class="classe b">B</span></li><li><span>Pharmacie P11, Ben Arous</span><span class="mt">−38,250 DT</span><span class="classe c">C</span></li></ul></div>
+          </div>
+        </div></div>
+        <span class="donnees">Données inventées</span>
+      </div>
     </div>
   </div>
 </section>
-
+<section class="section blanc" id="stock" aria-labelledby="titre-stock">
+  <div class="cadre">
+    <div class="tete rv">
+      <p class="etiquette">Stock et facturation</p>
+      <h2 id="titre-stock">De la commande à la facture, sans ressaisie.</h2>
+      <p>Une commande directe prise par un délégué préremplit la facture. En la validant, le stock sort du bon lot, dans la même opération.</p>
+    </div>
+    <div class="deux">
+      <div class="visuel rv dev" role="img" aria-label="Maquette d'une facture de vente préremplie depuis une commande, données inventées : lignes, unités gratuites, timbre, total et montant en lettres.">
+        <div class="in" style="position:relative"><span class="pre">Préremplie depuis la commande</span>
+          <div class="facture">
+            <div class="ent"><div><h5>Facture 2026-00142</h5><small>Date 14/10/2026, échéance 13/11/2026</small></div><span class="pill ok">Validée</span></div>
+            <div class="cartes2"><div><b>Facturé à</b>Parapharmacie P02<br>Ariana</div><div><b>Origine</b>Commande directe du 14/10<br>Délégué VP 03</div></div>
+            <table><thead><tr><th>Produit</th><th>Lot</th><th class="n">Qté</th><th class="n">P.U. HT</th><th class="n">Net HT</th></tr></thead><tbody>
+              <tr><td>Crème solaire visage</td><td>L-2403</td><td class="n">24</td><td class="n">12,500</td><td class="n">300,000</td></tr>
+              <tr class="gr"><td>Gratuit 10/1</td><td>L-2403</td><td class="n">2</td><td class="n">0,000</td><td class="n">0,000</td></tr>
+              <tr><td>Gel nettoyant doux</td><td>L-2311</td><td class="n">12</td><td class="n">9,000</td><td class="n">108,000</td></tr>
+              <tr><td>Sérum hydratant</td><td>L-2402</td><td class="n">6</td><td class="n">18,000</td><td class="n">108,000</td></tr>
+            </tbody></table>
+            <div class="pied-f"><div><span>Net HT</span><span>516,000</span></div><div><span>TVA 19 %</span><span>98,040</span></div><div><span>Timbre</span><span>1,000</span></div><div class="tt"><span>Net TTC</span><span>615,040 DT</span></div></div>
+            <div class="lettres">Arrêtée la présente facture à la somme de : six cent quinze dinars et quarante millimes</div>
+          </div>
+        </div>
+        <span class="donnees">Données inventées</span>
+      </div>
+      <div class="rv">
+        <ul class="liste-f">
+          <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5Z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></svg></span><div><h3>Le stock par dépôt, par produit et par lot</h3><p>Vendable ou non vendable, avec un journal de mouvements qui ne s'efface pas : une erreur se corrige par un mouvement inverse. Inventaires hebdomadaires ou mensuels, avec l'écart et son motif.</p></div></li>
+          <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h8l4 4v14H7Z"/><path d="M15 3v4h4M10 12h6M10 16h6"/></svg></span><div><h3>Des factures préremplies depuis les commandes</h3><p>Lignes, unités gratuites et remise viennent de la commande. Numérotation continue sans trou, PDF avec le montant en lettres, envoi par e-mail. Une erreur se corrige par « annuler et remplacer » : un avoir et un nouveau brouillon, en une action tracée.</p></div></li>
+          <li><span class="pic s"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5"/><circle cx="7" cy="7" r="2.2"/><circle cx="17" cy="17" r="2.2"/></svg></span><div><h3>Promotions et unités gratuites</h3><p>Une promotion « 10 achetés, 1 gratuit » est gardée sur la ligne, imprimée sur la facture et vérifiée par le serveur. Même chose sur les achats.</p></div></li>
+          <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 7h11v9h-11zM13.5 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span><div><h3>Des grossistes que l'on suit</h3><p>Le stock d'un grossiste est estimé à partir de ce qui lui est facturé et de ce que les délégués ont fait livrer par lui. Rotation, couverture en jours, alerte de rupture probable.</p></div></li>
+          <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg></span><div><h3>Des achats en devises et un coût de revient</h3><p>Facture d'achat en dinars, euros ou dollars, avec son taux de change. Les frais d'approche (douane, transit, transport, assurance) se répartissent sur les lignes. La réception validée entre en stock, avec l'écart signalé.</p></div></li>
+          <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 5h12l-2 4 2 4H5"/></svg></span><div><h3>Des prélèvements avec décharge</h3><p>Le bon d'un prélèvement s'imprime en deux exemplaires : l'un pour le client, l'autre revient cacheté, avec sa date et la personne qui l'a confirmé.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="reglements" aria-labelledby="titre-reglements">
+  <div class="cadre">
+    <div class="tete rv">
+      <p class="etiquette">Règlements</p>
+      <h2 id="titre-reglements">De la facture à l'argent reçu.</h2>
+      <p>Chaque facture validée entre d'elle-même dans les règlements, avec son échéance. Plus de cahier de chèques.</p>
+    </div>
+    <div class="deux inv">
+      <div class="visuel rv dev" role="img" aria-label="Maquette de l'échéancier des règlements, données inventées : chèques et traites à échéance, retenue à la source du mois.">
+        <div class="in"><div class="carte-m">
+          <div class="ent"><h5>Échéancier</h5><small>Novembre 2026</small></div>
+          <div class="echeance"><span class="d">02<small>nov.</small></span><div><b>Chèque · Grossiste G03</b><span class="s">Impayé : la dette est rouverte</span></div><span class="pill err">Impayé</span></div>
+          <div class="echeance"><span class="d">13<small>nov.</small></span><div><b>Chèque · Parapharmacie P02</b><span class="s">Facture 2026-00142</span></div><span class="pill ne">À encaisser</span></div>
+          <div class="echeance"><span class="d">15<small>nov.</small></span><div><b>Traite 1/3 · Pharmacie P07</b><span class="s">Remise en banque prévue</span></div><span class="pill att">Remise</span></div>
+          <div class="echeance"><span class="d">30<small>nov.</small></span><div><b>Traite 2/3 · Pharmacie P07</b><span class="s">Note : rappeler le client</span></div><span class="pill ne">À encaisser</span></div>
+          <div class="retenue"><span>Retenue à la source du mois</span><em>1 % par facture</em></div>
+        </div></div>
+        <span class="donnees">Données inventées</span>
+      </div>
+      <div class="rv">
+        <ul class="liste-f">
+          <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.8"/><path d="M6.5 12h.01M17.5 12h.01"/></svg></span><div><h3>Espèces, chèques, traites, virements</h3><p>Une facture se paie en plusieurs fois ; un règlement peut couvrir plusieurs factures. Rien ne s'efface : une erreur s'annule par une écriture inverse tracée.</p></div></li>
+          <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14h6l1 5H8ZM12 4a3 3 0 0 1 3 3c0 2-1.5 3-1.5 5h-3C10.5 10 9 9 9 7a3 3 0 0 1 3-3ZM5 21h14"/></svg></span><div><h3>Remplir et imprimer chèques et traites</h3><p>Depuis la facture : une formule en 1 à 12 fois, des montants et des dates préremplis, le montant en lettres. À l'impression, chaque donnée tombe dans sa propre case.</p></div></li>
+          <li><span class="pic s"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5"/><circle cx="7" cy="7" r="2.2"/><circle cx="17" cy="17" r="2.2"/></svg></span><div><h3>La retenue à la source de 1 %</h3><p>Calculée sur chaque facture : l'assistante coche, le montant se calcule. Total par mois et par entité, certificats manquants, export Excel.</p></div></li>
+          <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><div><h3>Échéancier, remises en banque, impayés</h3><p>Un impayé rouvre la dette et alerte la direction. Des notes avec une date de rappel reviennent dans « À décider aujourd'hui » jusqu'à ce qu'elles soient traitées.</p></div></li>
+          <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6Z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><div><h3>Un plafond de crédit par client</h3><p>Au-delà du plafond ou en cas de retard, la vente attend la validation du Directeur. Le délégué voit une simple remarque, jamais un montant.</p></div></li>
+          <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15Z"/><path d="M10 21h4"/></svg></span><div><h3>Une liste de recouvrement</h3><p>Solde, encours, ancienneté et retards de chaque client, calculés à la lecture.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section blanc" id="dates" aria-labelledby="titre-dates">
+  <div class="cadre">
+    <div class="tete rv">
+      <p class="etiquette">Retours et produits périmés</p>
+      <h2 id="titre-dates">Voir venir les dates, avant qu'elles ne coûtent.</h2>
+      <p>Zinova donne la visibilité et les alertes pour agir à temps sur les produits à date proche, les lots et la rotation. Ce que vous en faites reste votre décision.</p>
+    </div>
+    <div class="deux">
+      <div class="rv">
+        <ul class="liste-f">
+          <li><span class="pic s"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 22 20H2Z"/><path d="M12 10v4.5M12 17.5h.01"/></svg></span><div><h3>Les dates proches, dès le terrain</h3><p>L'animatrice signale un produit à date proche dans son rapport de ventes. La liste « Produits à date proche » montre, pharmacie par pharmacie, le produit, la date et la quantité.</p></div></li>
+          <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>Chaque lot a son état, calculé à la date du jour</h3><p>Disponible, péremption proche (90 jours), bloqué tant que son autorisation de mise sur le marché manque, ou périmé. Un lot périmé ou sans autorisation est refusé à la vente par le serveur.</p></div></li>
+          <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4l2-2M20 20v-5h-5"/></svg></span><div><h3>Le lot qui périme le plus tôt, proposé en premier</h3><p>Aux sorties de stock et à la facturation, Zinova propose le lot vendable à la péremption la plus proche ; vous pouvez en choisir un autre.</p></div></li>
+          <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg></span><div><h3>Des retours classés par type</h3><p>Un retour en bon état redevient vendable ; périmé, perdu ou cassé, il passe en non vendable. Les prélèvements, pertes et destructions sont validés par le Directeur.</p></div></li>
+          <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span><div><h3>La rotation chez les grossistes</h3><p>Sorties des 30 derniers jours, couverture en jours et alerte « rupture probable » sous 7 jours.</p></div></li>
+        </ul>
+        <p class="avert">Zinova ne promet aucun pourcentage de réduction : il rend visible ce qui se périme et ce qui revient, pour que vos équipes agissent plus tôt.</p>
+      </div>
+      <div class="visuel rv dev" role="img" aria-label="Maquette de la liste des lots, données inventées : numéro de lot, produit, péremption et état : disponible, péremption proche, bloqué, périmé.">
+        <div class="in"><div class="carte-m">
+          <div class="ent"><h5>Lots du dépôt principal</h5><small>État au 14/10/2026</small></div>
+          <table class="table-l"><thead><tr><th>Lot</th><th>Produit</th><th>Péremption</th><th>État</th></tr></thead><tbody>
+            <tr><td>L-2307</td><td>Crème solaire visage</td><td>09/2026</td><td><span class="pill err">Périmé</span></td></tr>
+            <tr><td>L-2311</td><td>Gel nettoyant doux</td><td>12/2026</td><td><span class="pill att">Péremption proche</span></td></tr>
+            <tr><td>L-2402</td><td>Sérum hydratant</td><td>06/2027</td><td><span class="pill ok">Disponible</span></td></tr>
+            <tr><td>L-2403</td><td>Crème solaire visage</td><td>05/2027</td><td><span class="pill ok">Disponible</span></td></tr>
+            <tr><td>L-2405</td><td>Brume après-soleil</td><td>08/2027</td><td><span class="pill ne">Bloqué, sans AMC</span></td></tr>
+            <tr><td>L-2409</td><td>Stick lèvres</td><td>03/2028</td><td><span class="pill ok">Disponible</span></td></tr>
+          </tbody></table>
+        </div></div>
+        <span class="donnees">Données inventées</span>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="section nuit" id="securite" aria-labelledby="titre-securite">
   <div class="cadre securite-grille">
-    <div class="tete">
+    <div class="tete rv">
+      <p class="etiquette">Sécurité</p>
       <h2 id="titre-securite">Vos données restent dans votre société.</h2>
-      <p>Les fiches de vos pharmacies, vos ventes et vos primes sont des données sensibles. La sécurité de Zinova est construite dans la base de données, pas ajoutée après.</p>
+      <p>Les fiches de vos pharmacies, vos ventes, vos factures et vos primes sont des données sensibles. La sécurité de Zinova est construite dans la base de données, pas ajoutée après.</p>
       <svg class="espaces" viewBox="0 0 340 200" aria-hidden="true">
         <path class="s" d="M10 30 L110 14 L128 92 L22 110Z M110 14 L222 26 L236 100 L128 92Z M222 26 L330 12 L326 104 L236 100Z M22 110 L128 92 L140 186 L14 192Z M236 100 L326 104 L332 190 L240 182Z"/>
         <path class="moi" d="M128 92 L236 100 L240 182 L140 186Z"/>
@@ -491,35 +401,131 @@
       </svg>
     </div>
     <div class="securite">
-      <div><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="20" rx="5"/><path d="M16 6v20"/><circle cx="10" cy="16" r="2"/></svg><h3>Une société, un espace séparé</h3><p>Double protection, dans l'application et dans la base : une erreur donne une page vide, jamais les données d'une autre société.</p></div>
-      <div><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="11" r="5"/><path d="M6 27c1.5-5.5 5.5-8 10-8s8.5 2.5 10 8"/></svg><h3>Chacun voit son travail</h3><p>Les droits suivent le métier. Une animatrice ne voit ni le chiffre d'affaires ni la prime de ses collègues.</p></div>
-      <div><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="3" width="14" height="26" rx="3.5"/><path d="M12.5 13h.01M16 13h.01M19.5 13h.01M12.5 18h.01M16 18h.01M19.5 18h.01"/></svg><h3>Double authentification</h3><p>La direction confirme chaque connexion avec un code à 6 chiffres. Chacun choisit son mot de passe ; personne d'autre ne le connaît.</p></div>
-      <div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 11.5A2.5 2.5 0 0 1 6.5 9h3l2-3h9l2 3h3A2.5 2.5 0 0 1 28 11.5V24a2.5 2.5 0 0 1-2.5 2.5h-19A2.5 2.5 0 0 1 4 24Z"/><path d="M11 17.5l3.5 3.5 6.5-7"/></svg><h3>Photos effacées après la décision</h3><p>La photo de check-in disparaît dès que la responsable valide ou refuse. La décision, elle, reste tracée.</p></div>
-      <div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h12l5 5v19H8Z"/><path d="M20 4v5h5M12 15h9M12 19.5h9M12 24h5"/></svg><h3>Chaque action sensible tracée</h3><p>Un journal d'audit séparé, que personne ne peut modifier ni effacer.</p></div>
-      <div><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="5" width="24" height="17" rx="3"/><path d="M11 27h10M16 22v5"/></svg><h3>Une session par compte</h3><p>Une nouvelle connexion ferme la session ouverte plus tôt : un compte ne sert pas à deux endroits à la fois.</p></div>
-      <div><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="4.5"/><path d="M8.2 23.8L23.8 8.2"/></svg><h3>Aucun traceur</h3><p>Ni publicité ni outil de mesure externe. Français ou anglais, selon le profil de chacun.</p></div>
+      <div class="rv" style="--i:0"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="20" rx="5"/><path d="M16 6v20"/><circle cx="10" cy="16" r="2"/></svg><h3>Une société, un espace séparé</h3><p>Double protection, dans l'application et dans la base de données : une erreur donne une page vide, jamais les données d'une autre société.</p></div>
+      <div class="rv" style="--i:1"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="11" r="5"/><path d="M6 27c1.5-5.5 5.5-8 10-8s8.5 2.5 10 8"/></svg><h3>Chacun voit son travail</h3><p>Les droits suivent le métier. Les montants de la société (ventes, achats, factures) ne sont visibles que de la direction et de la finance ; une animatrice ne voit ni le chiffre d'affaires ni la prime de ses collègues.</p></div>
+      <div class="rv" style="--i:2"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="3" width="14" height="26" rx="3.5"/><path d="M12.5 13h.01M16 13h.01M19.5 13h.01M12.5 18h.01M16 18h.01M19.5 18h.01"/></svg><h3>Double authentification</h3><p>Le Directeur, le Responsable financier et l'Assistante de direction confirment chaque connexion avec un code à 6 chiffres. Chacun choisit son mot de passe ; personne d'autre ne le connaît.</p></div>
+      <div class="rv" style="--i:3"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="5" width="24" height="17" rx="3"/><path d="M11 27h10M16 22v5"/></svg><h3>Une session par compte</h3><p>Une nouvelle connexion ferme la session ouverte plus tôt, et un e-mail prévient à chaque connexion depuis un nouvel appareil.</p></div>
+      <div class="rv" style="--i:4"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h12l5 5v19H8Z"/><path d="M20 4v5h5M12 15h9M12 19.5h9M12 24h5"/></svg><h3>Un journal d'audit</h3><p>Chaque action sensible est tracée dans un journal séparé, que personne ne peut modifier ni effacer, et que le Directeur peut lire.</p></div>
+      <div class="rv" style="--i:5"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 11.5A2.5 2.5 0 0 1 6.5 9h3l2-3h9l2 3h3A2.5 2.5 0 0 1 28 11.5V24a2.5 2.5 0 0 1-2.5 2.5h-19A2.5 2.5 0 0 1 4 24Z"/><path d="M11 17.5l3.5 3.5 6.5-7"/></svg><h3>Photos effacées après la décision</h3><p>La photo de check-in disparaît dès que la responsable valide ou refuse. La décision, elle, reste tracée.</p></div>
+      <div class="rv" style="--i:6"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="5" width="24" height="9" rx="2.5"/><rect x="4" y="18" width="24" height="9" rx="2.5"/><path d="M9 9.5h.01M9 22.5h.01"/></svg><h3>Des données hébergées</h3><p>Zinova est un service hébergé : rien à installer sur vos ordinateurs, et vos données restent dans l'espace réservé à votre société.</p></div>
+      <div class="rv" style="--i:7"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="4.5"/><path d="M8.2 23.8L23.8 8.2"/></svg><h3>Aucun traceur</h3><p>Ni publicité ni outil de mesure externe, et des polices servies par le site lui-même. Français ou anglais, selon le profil de chacun.</p></div>
     </div>
   </div>
 </section>
-
+<section class="section" id="mise-en-place" aria-labelledby="titre-mise">
+  <div class="cadre">
+    <div class="tete rv">
+      <p class="etiquette">Mise en place</p>
+      <h2 id="titre-mise">Comment Zinova se met en place, métier par métier.</h2>
+      <p>Pas d'installation sur vos ordinateurs : chaque personne ouvre Zinova dans son navigateur ou l'installe sur son téléphone ou sa tablette.</p>
+    </div>
+    <ol class="etapes etapes-zone rv" id="etapes">
+      <li><h3>Nous ouvrons l'espace de votre société</h3><p>À votre adresse, par exemple alpha.zinova.tn, avec les modules que vous avez choisis.</p></li>
+      <li><h3>Vos données de départ sont chargées</h3><p>Le référentiel des pharmacies, parapharmacies et médecins est déjà là. Nous ajoutons vos produits, vos objectifs et vos équipes.</p></li>
+      <li><h3>Chacun active son compte</h3><p>Un e-mail, un lien à usage unique, un mot de passe choisi par la personne. La direction, la finance et l'assistante de direction ajoutent un code à 6 chiffres.</p></li>
+      <li><h3>Le terrain travaille, vous voyez</h3><p>Dès la première journée, les check-in, les visites et les rapports arrivent dans votre tableau de bord.</p></li>
+    </ol>
+    <p class="etiquette rv">Par métier</p>
+    <div class="roles rv">
+      <div class="onglets" role="tablist" aria-label="Choisissez un métier" hidden>
+        <button class="onglet" type="button" role="tab" id="o-directeur" aria-controls="m-directeur"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Directeur</button>
+        <button class="onglet" type="button" role="tab" id="o-responsables" aria-controls="m-responsables"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Responsables</button>
+        <button class="onglet" type="button" role="tab" id="o-animatrices" aria-controls="m-animatrices"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Animatrices</button>
+        <button class="onglet" type="button" role="tab" id="o-delegues" aria-controls="m-delegues"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M18.5 12h.01"/></svg>Délégués</button>
+        <button class="onglet" type="button" role="tab" id="o-finance" aria-controls="m-finance"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.8"/><path d="M6.5 12h.01M17.5 12h.01"/></svg>Finance et logistique</button>
+        <button class="onglet" type="button" role="tab" id="o-rh" aria-controls="m-rh"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 5.2a3.5 3.5 0 0 1 0 5.6M18 14.8c1.9.7 3.2 2.4 3.5 5.2"/></svg>Ressources humaines</button>
+      </div>
+      <article class="metier" id="m-directeur" aria-labelledby="t-directeur">
+        <div><p class="appareil"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Ordinateur</p><h3 id="t-directeur">Directeur</h3><p class="besoin">Voir ce qui s'est vraiment passé, et décider vite.</p></div>
+        <div><h4>Ce que le métier y trouve</h4><ul><li>Tableau de bord, statistiques et « À décider aujourd'hui »</li><li>Rentabilité des animations, potentiel des secteurs, points à vérifier</li><li>Objectifs, dépôts, fournisseurs, plafonds de crédit, validations</li></ul>
+          <div class="demarrage"><h4>Pour démarrer</h4><ul><li>Consulter le catalogue et créer les équipes</li><li>Affecter chacun à ses secteurs</li><li>Fixer les objectifs du mois</li></ul></div></div>
+      </article>
+      <article class="metier" id="m-responsables" aria-labelledby="t-responsables">
+        <div><p class="appareil"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Ordinateur</p><h3 id="t-responsables">Responsables</h3><p class="besoin">Planifier sans conflit, valider sans courir après les photos.</p></div>
+        <div><h4>Ce que le métier y trouve</h4><ul><li>Responsable des animatrices : planning, check-in à valider, rapports de ventes, produits à date proche</li><li>Responsables des délégués : visites par équipe, portefeuilles, inactivités, secteurs de l'équipe</li><li>Le stock disponible, sans prix ni lot</li></ul>
+          <div class="demarrage"><h4>Pour démarrer</h4><ul><li>Saisir le planning de la semaine</li><li>Composer les portefeuilles</li><li>Valider le premier check-in de l'équipe</li></ul></div></div>
+      </article>
+      <article class="metier" id="m-animatrices" aria-labelledby="t-animatrices">
+        <div><p class="appareil"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Téléphone</p><h3 id="t-animatrices">Animatrices</h3><p class="besoin">Prouver sa journée en quelques gestes, et savoir ce qu'elle gagne.</p></div>
+        <div><h4>Ce que le métier y trouve</h4><ul><li>Check-in avec une photo prise sur place, ou scan de l'étiquette QR</li><li>Rapport de ventes, produit à date proche signalé</li><li>Prime estimée en cours de mois et frais de transport</li></ul>
+          <div class="demarrage"><h4>Pour démarrer</h4><ul><li>Installer l'application sur le téléphone</li><li>Faire un premier check-in</li><li>Saisir un premier rapport de ventes</li></ul></div></div>
+      </article>
+      <article class="metier" id="m-delegues" aria-labelledby="t-delegues">
+        <div><p class="appareil"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M18.5 12h.01"/></svg>Tablette</p><h3 id="t-delegues">Délégués</h3><p class="besoin">Préparer sa visite, la rendre compte une fois, commander sur place.</p></div>
+        <div><h4>Ce que le métier y trouve</h4><ul><li>Planning, cibles à visiter par secteur et compte rendu de visite</li><li>5 dernières visites et alerte « déjà visitée »</li><li>Commande avec ou sans visite, grossiste au choix</li></ul>
+          <div class="demarrage"><h4>Pour démarrer</h4><ul><li>Installer l'application sur la tablette</li><li>Ouvrir son portefeuille et ses secteurs</li><li>Réaliser une première visite et la rendre compte</li></ul></div></div>
+      </article>
+      <article class="metier" id="m-finance" aria-labelledby="t-finance">
+        <div><p class="appareil"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.8"/><path d="M6.5 12h.01M17.5 12h.01"/></svg>Ordinateur</p><h3 id="t-finance">Finance et logistique</h3><p class="besoin">De la facture à l'encaissement, sans retaper une ligne.</p></div>
+        <div><h4>Ce que le métier y trouve</h4><ul><li>Responsable financier : fournisseurs, factures d'achat en devises, réceptions, factures de vente</li><li>Assistante de direction : règlements, chèques et traites, retenue à la source, recouvrement</li><li>Coordinatrice et assistante logistique : stock, lots, prélèvements, sans aucun montant</li></ul>
+          <div class="demarrage"><h4>Pour démarrer</h4><ul><li>Valider une première réception d'achat en stock</li><li>Émettre une première facture depuis une commande</li><li>Reprendre les soldes de départ, facture par facture</li></ul></div></div>
+      </article>
+      <article class="metier" id="m-rh" aria-labelledby="t-rh">
+        <div><p class="appareil"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 5.2a3.5 3.5 0 0 1 0 5.6M18 14.8c1.9.7 3.2 2.4 3.5 5.2"/></svg>Ordinateur</p><h3 id="t-rh">Ressources humaines</h3><p class="besoin">Tenir les congés, le matériel et les frais sans relances par téléphone.</p></div>
+        <div><h4>Ce que le métier y trouve</h4><ul><li>Congés, soldes acquis chaque mois, calendrier des absences</li><li>Matériel remis, avec bon de remise</li><li>Primes du mois et frais de transport des animatrices</li></ul>
+          <div class="demarrage"><h4>Pour démarrer</h4><ul><li>Ouvrir les fiches des employés</li><li>Saisir les soldes de congés de départ</li><li>Valider une première demande de congé</li></ul></div></div>
+      </article>
+    </div>
+    <div class="decideur rv">
+      <div>
+        <h3>Pour la direction générale et le financier</h3>
+        <p>Une licence annuelle, par module : le noyau commun, puis les modules de votre choix. Stock, puis facturation, se souscrivent à part.</p>
+      </div>
+      <dl>
+        <div><dt>Des primes qu'on ne recalcule plus</dt><dd>Calculées à partir des rapports validés, avec le détail par produit et par marque.</dd></div>
+        <div><dt>Plusieurs entités de facturation</dt><dd>Une société peut facturer sous plusieurs entités, chacune avec son en-tête, sa numérotation et son matricule fiscal.</dd></div>
+        <div><dt>Tarifs sur demande</dt><dd>Selon le nombre de personnes sur le terrain et les modules choisis.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+<section class="section blanc" id="aide" aria-labelledby="titre-aide">
+  <div class="cadre aide">
+    <div class="rv">
+      <p class="etiquette">Centre d'aide</p>
+      <h2 id="titre-aide" style="font-size:clamp(30px,3.7vw,46px);line-height:1.08">Chaque fonction montre comment elle marche.</h2>
+      <p style="margin-top:18px;font-size:18.5px;color:var(--discret)">L'aide est rangée par domaines. Chaque fonction a sa fiche : à quoi elle sert, qui peut l'utiliser, les étapes à suivre, et un bouton pour ouvrir l'écran concerné.</p>
+      <ul class="liste-f" style="margin-top:28px">
+        <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg></span><div><h3>Une recherche instantanée</h3><p>Tapez « chèque » : toutes les fonctions liées aux chèques apparaissent, sans souci d'accents ni de pluriel.</p></div></li>
+        <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></span><div><h3>Une fenêtre pour montrer comment faire</h3><p>Un clic ouvre les étapes et, pour les principales fonctions, un diaporama de captures de l'écran réel, dans la langue de l'utilisateur.</p></div></li>
+        <li><span class="pic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 5.2a3.5 3.5 0 0 1 0 5.6M18 14.8c1.9.7 3.2 2.4 3.5 5.2"/></svg></span><div><h3>Seulement ce qui vous concerne</h3><p>Une fiche ne se montre qu'au métier et aux modules concernés : chacun lit son aide, pas celle des autres.</p></div></li>
+      </ul>
+    </div>
+    <div class="rv dev" role="img" aria-label="Maquette du centre d'aide : une recherche « chèque » liste les fiches liées, et une fenêtre montre les étapes d'une fiche.">
+      <div class="in"><div class="aide-ecran">
+        <div class="recherche"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg><span>chèque<i class="curs"></i></span></div>
+        <ul>
+          <li><div><b>Remplir et imprimer un chèque ou une traite</b><span class="s">Facturation</span></div><span class="pill ok">Ouvrir l'écran</span></li>
+          <li><div><b>Enregistrer un règlement</b><span class="s">Règlements</span></div><span class="pill ne">Voir</span></li>
+          <li><div><b>Suivre l'échéancier des chèques</b><span class="s">Règlements</span></div><span class="pill ne">Voir</span></li>
+        </ul>
+        <div class="fen"><b>Remplir un chèque ou une traite</b>
+          <ol><li>Ouvrez la facture validée.</li><li>Choisissez la formule : 1 à 12 fois.</li><li>Vérifiez les montants et les dates.</li><li>Imprimez : chaque donnée tombe dans sa case.</li></ol></div>
+      </div></div>
+      <span class="donnees">Maquette, données inventées</span>
+    </div>
+  </div>
+</section>
 <section class="section" id="contact" aria-labelledby="titre-contact">
   <div class="cadre contact">
     <div>
-      <div class="tete">
+      <div class="tete rv">
+        <p class="etiquette">Démonstration</p>
         <h2 id="titre-contact">Voyons Zinova sur vos métiers.</h2>
         <p>Une démonstration de 45 minutes avec vos responsables, sur vos cas : animations, visites, commandes, stock, facturation, règlements, primes.</p>
       </div>
-      <ul>
+      <ul class="rv">
         <li>Réponse sous 48 heures ouvrées</li>
         <li>Tarifs sur demande, selon le nombre de personnes sur le terrain et les modules</li>
         <li>Démonstration sur des données inventées, jamais les vôtres</li>
       </ul>
       <p class="direct">Ou écrivez-nous : <a href="mailto:contact@zinova.tn" id="adresse">contact@zinova.tn</a><button class="lien-copie" type="button" id="copier">Copier l'adresse</button><span class="copie-etat" id="copie-etat" role="status"></span></p>
+      <p class="dom-note"><b>À l'étude, sans date :</b> le lien avec le cabinet comptable et les notifications sur le téléphone quand l'application est fermée.</p>
     </div>
-    <form class="formulaire signal" id="formulaire" novalidate aria-label="Demande de démonstration">
+    <form class="formulaire signal rv" id="formulaire" novalidate aria-label="Demande de démonstration">
       <div class="champ"><label for="f-nom">Nom et prénom</label><input id="f-nom" name="nom" autocomplete="name" required aria-describedby="e-nom"><span class="err" id="e-nom"></span></div>
       <div class="champ"><label for="f-societe">Société</label><input id="f-societe" name="societe" autocomplete="organization" required aria-describedby="e-societe"><span class="err" id="e-societe"></span></div>
-      <div class="champ"><label for="f-fonction">Fonction</label><select id="f-fonction" name="fonction" required aria-describedby="e-fonction"><option value="">Choisir</option><option>Direction générale</option><option>Direction commerciale ou marketing</option><option>Responsable des animatrices</option><option>Responsable des délégués</option><option>Ressources humaines</option><option>Autre</option></select><span class="err" id="e-fonction"></span></div>
+      <div class="champ"><label for="f-fonction">Fonction</label><select id="f-fonction" name="fonction" required aria-describedby="e-fonction"><option value="">Choisir</option><option>Direction générale</option><option>Direction commerciale ou marketing</option><option>Responsable des animatrices</option><option>Responsable des délégués</option><option>Finance ou comptabilité</option><option>Ressources humaines</option><option>Autre</option></select><span class="err" id="e-fonction"></span></div>
       <div class="champ"><label for="f-effectif">Personnes sur le terrain</label><select id="f-effectif" name="effectif" required aria-describedby="e-effectif"><option value="">Choisir</option><option>Moins de 10</option><option>10 à 30</option><option>31 à 80</option><option>Plus de 80</option></select><span class="err" id="e-effectif"></span></div>
       <div class="champ"><label for="f-email">E-mail professionnel</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email"><span class="err" id="e-email"></span></div>
       <div class="champ"><label for="f-tel">Téléphone (facultatif)</label><input id="f-tel" name="telephone" type="tel" placeholder="20 365 147" autocomplete="tel" inputmode="tel" aria-describedby="e-tel"><span class="err" id="e-tel"></span></div>
@@ -538,11 +544,11 @@
     <svg xmlns="http://www.w3.org/2000/svg" class="logo" viewBox="0 0 465 120" role="img" aria-label="Zinova"><title>Zinova</title><defs><mask id="zn-gap-2"><rect width="120" height="120" fill="#fff"/><circle cx="100" cy="20" r="16.5" fill="#000"/></mask></defs><g mask="url(#zn-gap-2)"><rect x="10" y="14" width="96" height="96" rx="28" fill="#FFFFFF"/><path d="M38 46 H78 L40 82 H80" fill="none" stroke="#0F1F33" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></g><circle cx="100" cy="20" r="14" fill="#F2A541"/><path d="M187.70 99.50L143.70 99.50L143.70 88.30L168.70 58.30L167.70 57L143.80 57L143.80 44.70L186.90 44.70L186.90 55.90L161.80 86L162.80 87.20L187.70 87.20L187.70 99.50ZM212.60 99.50L196.60 99.50L196.60 56.50L189.30 56.50L189.30 44.70L212.60 44.70L212.60 99.50ZM202.80 39.30L202.80 39.30Q198.30 39.30 196.15 36.95Q194 34.60 194 31L194 31Q194 27.30 196.15 24.95Q198.30 22.60 202.80 22.60Q207.30 22.60 209.45 24.95Q211.60 27.30 211.60 31L211.60 31Q211.60 34.60 209.45 36.95Q207.30 39.30 202.80 39.30ZM239.90 99.50L223.90 99.50L223.90 44.70L236.60 44.70L236.60 58.50Q237.10 56.20 237.90 54.20L237.90 54.20Q240 48.60 244.40 45.80Q248.80 43 255.10 43L255.10 43L255.80 43Q265.40 43 270.45 49.25Q275.50 55.50 275.50 68.20L275.50 68.20L275.50 99.50L259.50 99.50L259.50 67.30Q259.50 62.90 256.90 60.10Q254.30 57.30 249.90 57.30L249.90 57.30Q245.40 57.30 242.65 60.15Q239.90 63 239.90 67.60L239.90 67.60L239.90 99.50ZM312.30 101.40L312.30 101.40Q305.10 101.40 299.50 99.15Q293.90 96.90 290.05 93Q286.20 89.10 284.20 84.05Q282.20 79 282.20 73.40L282.20 73.40L282.20 71.10Q282.20 65.40 284.25 60.25Q286.30 55.10 290.25 51.20Q294.20 47.30 299.80 45.05Q305.40 42.80 312.30 42.80L312.30 42.80Q319.40 42.80 324.95 45.05Q330.50 47.30 334.40 51.20Q338.30 55.10 340.40 60.25Q342.50 65.40 342.50 71.10L342.50 71.10L342.50 73.40Q342.50 79 340.50 84.05Q338.50 89.10 334.65 93Q330.80 96.90 325.20 99.15Q319.60 101.40 312.30 101.40ZM312.30 87.90L312.30 87.90Q317 87.90 320.10 85.90Q323.20 83.90 324.85 80.30Q326.50 76.70 326.50 72.30L326.50 72.30Q326.50 67.60 324.80 64.05Q323.10 60.50 319.95 58.40Q316.80 56.30 312.30 56.30L312.30 56.30Q307.90 56.30 304.70 58.40Q301.50 60.50 299.85 64.05Q298.20 67.60 298.20 72.30L298.20 72.30Q298.20 76.70 299.80 80.30Q301.40 83.90 304.60 85.90Q307.80 87.90 312.30 87.90ZM386.20 99.50L360.80 99.50L344.40 44.70L360.90 44.70L372.60 86.20L374.90 86.20L385.00 44.70L400.40 44.70L386.20 99.50ZM452.20 99.50L439.50 99.50L439.50 89Q438.80 91.10 437.90 92.80L437.90 92.80Q435.60 96.70 431.65 98.80Q427.70 100.90 422 100.90L422 100.90Q416.10 100.90 411.65 98.80Q407.20 96.70 404.70 92.75Q402.20 88.80 402.20 83.30L402.20 83.30Q402.20 77.30 405.30 73.45Q408.40 69.60 414 67.75Q419.60 65.90 426.90 65.90L426.90 65.90L436.80 65.90L436.80 65.70Q436.80 61.50 434.80 59.40Q432.80 57.30 428.40 57.30L428.40 57.30Q426.20 57.30 422.60 57.40Q419 57.50 415.20 57.70Q411.40 57.90 408.30 58.10L408.30 58.10L408.30 44.60Q410.60 44.40 413.70 44.20Q416.80 44 420.10 43.90Q423.40 43.80 426.30 43.80L426.30 43.80Q434.70 43.80 440.45 46.20Q446.20 48.60 449.20 53.45Q452.20 58.30 452.20 65.90L452.20 65.90L452.20 99.50ZM436.80 79.20L436.80 74.80L426.80 74.80Q422.60 74.80 420.35 76.85Q418.10 78.90 418.10 82.40L418.10 82.40Q418.10 85.70 420.35 87.75Q422.60 89.80 426.80 89.80L426.80 89.80Q429.50 89.80 431.65 88.85Q433.80 87.90 435.20 85.60Q436.60 83.30 436.80 79.20L436.80 79.20Z" fill="#FFFFFF"/></svg>
     <p>Zinova, logiciel tunisien de gestion pour les laboratoires et distributeurs de parapharmacie. Du terrain à l'encaissement, sans ressaisie.</p>
     <p><a href="mailto:contact@zinova.tn">contact@zinova.tn</a></p>
+    <p class="attribution">Carte de la Tunisie : contour d'après Natural Earth (domaine public, paquet world-atlas, licence ISC) ; limites des gouvernorats d'après geoBoundaries (licence CC BY 4.0), elles-mêmes issues d'OpenStreetMap (© les contributeurs d'OpenStreetMap, licence ODbL). Tracés simplifiés. <a href="https://www.geoboundaries.org" rel="noopener">geoBoundaries</a> · <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a></p>
   </div>
 </footer>
 <script>window.ZT={
   ouvert:"Check-in ouvert de 08:45 à 10:00",
-  evt:["Check-in en pharmacie","Visite chez le Dr M01","Rapport de ventes","Commande au grossiste","La direction voit la journée"],
   selectionnee:"Adresse sélectionnée : copiez-la avec Ctrl+C.",copiee:"Adresse copiée.",
   e:{nom:"Indiquez votre nom et prénom.",societe:"Indiquez le nom de votre société.",fonction:"Choisissez votre fonction.",effectif:"Choisissez un nombre de personnes.",email:"Indiquez une adresse e-mail valide, par exemple nom@societe.tn.",tel:"Indiquez un numéro tunisien à 8 chiffres, par exemple 20 365 147.",accord:"Cochez cette case pour que nous puissions vous répondre."},
   merci:function(p){return "Merci "+p+". Votre demande est complète, mais ce formulaire n'envoie rien pour l'instant : écrivez-nous à contact@zinova.tn pour obtenir votre démonstration.";}
