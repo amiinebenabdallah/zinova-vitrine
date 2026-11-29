@@ -40,12 +40,27 @@
   function lanceHorloge(){
     if(!anim||!horloge)return;
     var t0=performance.now(), etapes=[[0,525],[.4,532],[1.38,630],[2.21,760],[3.13,910],[4.4,1080]];
-    (function tic(t){var s=(t-t0)/1000;horloge.textContent=hhmm(interpole(s,etapes));if(s<4.5)requestAnimationFrame(tic);})(t0);
+    (function tic(t){var s=(t-t0)/1000;horloge.textContent=hhmm(interpole(s,etapes));if(s<4.5)requestAnimationFrame(tic);else heureReelle();})(t0);
+  }
+  /* Après la frise : l'heure et la date réelles de Tunis */
+  var dateHeros=document.getElementById('date-heros'),minuteur=null;
+  function heureReelle(){
+    if(!horloge)return;
+    var en=document.documentElement.lang==='en',now=new Date();
+    try{
+      horloge.textContent=new Intl.DateTimeFormat('fr-FR',{timeZone:'Africa/Tunis',hour:'2-digit',minute:'2-digit',hour12:false}).format(now);
+      if(dateHeros){
+        var p={};new Intl.DateTimeFormat(en?'en-GB':'fr-FR',{timeZone:'Africa/Tunis',weekday:'long',day:'2-digit',month:'2-digit'}).formatToParts(now).forEach(function(x){p[x.type]=x.value;});
+        var j=p.weekday.charAt(0).toUpperCase()+p.weekday.slice(1);
+        dateHeros.textContent=j+' '+p.day+'/'+p.month+(en?', Greater Tunis':', Grand Tunis');
+      }
+    }catch(e){return;}
+    if(!minuteur)minuteur=setInterval(heureReelle,20000);
   }
   if(anim&&'IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){vu(e.target);if(e.target===scene)lanceHorloge();io.unobserve(e.target);}});},{threshold:.18,rootMargin:'0px 0px -6% 0px'});
     revele.forEach(function(el){io.observe(el);});
-  } else revele.forEach(vu);
+  } else {revele.forEach(vu);heureReelle();}
 
   /* Aujourd'hui / Avec Zinova */
   var bascule=document.getElementById('bascule'), registre=document.getElementById('registre');
