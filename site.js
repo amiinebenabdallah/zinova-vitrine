@@ -39,7 +39,7 @@
   /* La frise : l'horloge suit la ligne de tournée */
   function lanceHorloge(){
     if(!anim||!horloge)return;
-    var t0=performance.now(), etapes=[[0,525],[.4,532],[1.38,630],[2.21,760],[3.13,910],[4.4,1080]];
+    var t0=performance.now(), etapes=[[0,525],[.4,532],[1.3,630],[2.2,760],[3.1,910],[4,1080]];
     (function tic(t){var s=(t-t0)/1000;horloge.textContent=hhmm(interpole(s,etapes));if(s<4.5)requestAnimationFrame(tic);else heureReelle();})(t0);
   }
   /* Après la frise : l'heure et la date réelles de Tunis */
@@ -62,25 +62,20 @@
     revele.forEach(function(el){io.observe(el);});
   } else {revele.forEach(vu);heureReelle();}
 
-  /* Aujourd'hui / Avec Zinova */
-  var bascule=document.getElementById('bascule'), registre=document.getElementById('registre');
-  registre.setAttribute('data-vue','avant');
-  bascule.hidden=false;
-  bascule.addEventListener('change',function(e){var v=e.target.value;bascule.setAttribute('data-vue',v);registre.setAttribute('data-vue',v);});
-
-  /* Par métier : onglets */
-  var liste=document.querySelector('.onglets'), onglets=[].slice.call(liste.querySelectorAll('[role="tab"]'));
-  liste.hidden=false;
-  function choisir(o,focus,anime){
-    onglets.forEach(function(x){var oui=x===o,p=document.getElementById(x.getAttribute('aria-controls'));x.setAttribute('aria-selected',oui?'true':'false');x.tabIndex=oui?0:-1;p.hidden=!oui;if(oui&&anime&&anim){p.classList.remove('entre');void p.offsetWidth;p.classList.add('entre');}});
-    if(focus)o.focus();
+  /* Se connecter : ouvre l'espace de la société (alpha.zinova.tn) ; rien n'est vérifié ni enregistré ici */
+  var fc=document.getElementById('form-connexion');
+  if(fc){
+    var ce=document.getElementById('f-espace'),cadreE=document.getElementById('cadre-espace'),ee=document.getElementById('e-espace');
+    ce.addEventListener('input',function(){ee.textContent='';cadreE.removeAttribute('aria-invalid');ce.removeAttribute('aria-invalid');});
+    fc.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var v=ce.value.trim().toLowerCase().replace(/^https?:\/\//,'').replace(/\/.*$/,'').replace(/\.zinova\.tn$/,'');
+      if(!/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(v)){ee.textContent=T.espace;cadreE.setAttribute('aria-invalid','true');ce.setAttribute('aria-invalid','true');ce.focus();return;}
+      window.location.href='https://'+v+'.zinova.tn/';
+    });
+    var pop=document.getElementById('connexion');
+    if(pop)pop.addEventListener('toggle',function(e){if(e.newState==='open'){fermer();setTimeout(function(){ce.focus();},0);}});
   }
-  onglets.forEach(function(o,i){
-    var p=document.getElementById(o.getAttribute('aria-controls'));p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',o.id);p.tabIndex=0;
-    o.addEventListener('click',function(){choisir(o,false,true);});
-    o.addEventListener('keydown',function(e){var n=null;if(e.key==='ArrowRight')n=onglets[(i+1)%onglets.length];else if(e.key==='ArrowLeft')n=onglets[(i-1+onglets.length)%onglets.length];else if(e.key==='Home')n=onglets[0];else if(e.key==='End')n=onglets[onglets.length-1];if(n){e.preventDefault();choisir(n,true,true);}});
-  });
-  choisir(onglets[0],false,false);
 
   /* Contact */
   var copier=document.getElementById('copier'), etat=document.getElementById('copie-etat');
